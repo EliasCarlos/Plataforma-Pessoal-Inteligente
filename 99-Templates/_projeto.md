@@ -1,0 +1,91 @@
+---
+id: {{date:YYYYMMDD}}-{{time:HHmm}}
+title: {{title}}
+area: projetos
+type: projeto
+tags: [projeto]
+status: ativo
+created: {{date:YYYYMMDD}}-{{time:HHmm}}
+updated: {{date:YYYYMMDD}}-{{time:HHmm}}
+objetivo: ""
+sucesso: ""
+stakeholders: []
+area_responsavel: pessoal
+data_inicio: {{date:YYYY-MM-DD}}
+data_fim_prevista: ""
+fase_atual: descoberta
+---
+
+# {{title}}
+
+> **Charter do Projeto** — Visão única, compartilhada e imutável (muda só com decisão registrada).
+
+---
+
+## 🎯 Objetivo
+
+{{objetivo}}
+
+> Uma frase que responde: *o que este projeto entrega?*
+
+---
+
+## ✅ Critérios de Sucesso
+
+{{sucesso}}
+
+> Como sabemos que "está pronto"? Mensurável, binário, verificável.
+
+---
+
+## 👥 Stakeholders
+
+| Papel | Nome | Responsabilidade |
+|-------|------|------------------|
+| Sponsor |  |  |
+| Lead |  |  |
+| Contribuidores |  |  |
+
+---
+
+## 📅 Cronograma Macro
+
+| Fase | Início Previsto | Fim Previsto | Status |
+|------|-----------------|--------------|--------|
+| Descoberta | {{date:YYYY-MM-DD}} |  | 🟡 Em andamento |
+| Planejamento |  |  | ⚪ Pendente |
+| Execução |  |  | ⚪ Pendente |
+| Encerramento |  |  | ⚪ Pendente |
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+{{title}}/
+├── 00-visao.md           ← ESTE ARQUIVO (charter)
+├── 01-roadmap.md         ← Fases, marcos, dependências
+├── 02-decisoes/          ← ADRs (um por decisão)
+├── 03-riscos.md          ← Matriz de riscos
+├── 04-backlog/           ← Um arquivo por épico/feature
+├── 05-reunioes/          ← Meeting notes
+├── 06-retrospectivas/    ← Por fase/sprint
+├── 07-entregaveis/       ← Index de outputs
+└── 99-arquivo/           ← Coisas encerradas
+```
+
+---
+
+## 🔗 Links Rápidos
+
+- Roadmap: [[01-roadmap.md]]
+- Riscos: [[03-riscos.md]]
+- Backlog: [[04-backlog/]]
+- Decisões: [[02-decisoes/]]
+- Entregáveis: [[07-entregaveis/index.md]]
+
+---
+
+## 📝 Notas Livres
+
+> Contexto extra, motivação, restrições conhecidas, dependências externas.
