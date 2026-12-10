@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, setup, infra]
 status: concluido
 created: 20250115-1100
-updated: 20250120-1430
+updated: 20251210-1150
 projeto: "Plataforma Pessoal Inteligente"
 epico: "Setup Inicial"
 prioridade: alta

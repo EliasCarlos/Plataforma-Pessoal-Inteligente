@@ -4,9 +4,9 @@ title: Estrutura de Projetos — 30-Projetos/ Operacional
 area: projetos
 type: backlog
 tags: [projeto, backlog, projetos, estrutura]
-status: em_andamento
+status: concluido
 created: 20250120-1000
-updated: 20250120-1430
+updated: 20251210-1145
 projeto: "Plataforma Pessoal Inteligente"
 epico: "Estrutura de Projetos"
 prioridade: alta
@@ -33,9 +33,10 @@ Implementar a estrutura padronizada de projetos (ADR 005) com templates, pastas 
 - [x] 01-roadmap.md
 - [x] 03-riscos.md
 - [x] 5 ADRs iniciais em 02-decisoes/
-- [x] 2 backlog épicos em 04-backlog/
-- [ ] Comando `/np` para criar novo projeto
-- [ ] Index de entregáveis (07-entregaveis/index.md)
+- [x] 3 backlog épicos em 04-backlog/
+- [x] Comando `/np` para criar novo projeto (testado com "Projeto Teste")
+- [x] Index de entregáveis (07-entregaveis/index.md)
+- [x] Validação com cenário real: projeto teste criado, estrutura completa verificada
 
 ### Não Incluído (fora de escopo)
 - [ ] Integração com ferramentas externas (GitHub, Linear, etc.)
@@ -53,10 +54,10 @@ Implementar a estrutura padronizada de projetos (ADR 005) com templates, pastas 
 | T04 | Criar 01-roadmap.md | doc | 🔴 Alta | 15min | ✅ Concluída | Elias |
 | T05 | Criar 03-riscos.md | doc | 🔴 Alta | 15min | ✅ Concluída | Elias |
 | T06 | Criar 5 ADRs iniciais | doc | 🔴 Alta | 30min | ✅ Concluída | Elias |
-| T07 | Criar 2 backlog épicos | doc | 🔴 Alta | 20min | ✅ Concluída | Elias |
-| T08 | Implementar comando `/np` | dev | 🟡 Média | 30min | 🟡 Em andamento | Elias |
-| T09 | Criar 07-entregaveis/index.md | doc | 🟢 Baixa | 10min | ⚪ Pendente | Elias |
-| T10 | Validar estrutura com cenários reais | teste | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T07 | Criar 3 backlog épicos | doc | 🔴 Alta | 20min | ✅ Concluída | Elias |
+| T08 | Implementar comando `/np` | dev | 🟡 Média | 30min | ✅ Concluída | Elias |
+| T09 | Criar 07-entregaveis/index.md | doc | 🟢 Baixa | 10min | ✅ Concluída | Elias |
+| T10 | Validar estrutura com cenários reais | teste | 🔴 Alta | 20min | ✅ Concluída | Elias |
 
 ---
 
@@ -66,8 +67,8 @@ Implementar a estrutura padronizada de projetos (ADR 005) com templates, pastas 
 2. [x] Projeto "Plataforma Pessoal Inteligente" tem estrutura completa
 3. [x] ADRs rastreiam decisões chave
 4. [x] Backlog tem épicos com tasks rastreáveis
-5. [ ] Comando `/np` cria projeto novo em < 10 seg
-6. [ ] Busca `area:projetos type:decisao` retorna ADRs do projeto
+5. [x] Comando `/np` cria projeto novo em < 10 seg (validado com "Projeto Teste")
+6. [x] Busca `area:projetos type:decisao` retorna ADRs do projeto (validado via /busca)
 
 ---
 
@@ -93,10 +94,10 @@ Implementar a estrutura padronizada de projetos (ADR 005) com templates, pastas 
 ## 📊 Progresso
 
 - **Total tasks:** 10
-- **Concluídas:** 7
-- **Em andamento:** 1
+- **Concluídas:** 10
+- **Em andamento:** 0
 - **Bloqueadas:** 0
-- **% Concluído:** 70%
+- **% Concluído:** 100%
 
 ---
 

@@ -73,6 +73,17 @@ updated: YYYYMMDD-HHMM
 | **Nota estruturada** | `/nn <título> :: <conteúdo>`          | Cria nota em `00-Inbox/` com template `_nota.md`                                           |
 | **Daily de hoje**    | `/nd`                                | Cria/abre daily de hoje em `70-Daily/` com template `_daily.md`                            |
 | **Decisão**          | `/ndc <título> :: <contexto>`         | Cria nota de decisão em `00-Inbox/` com template `_decisao.md`                             |
+| **Novo projeto**     | `/np <título> :: <objetivo>`          | Cria projeto em `30-Projetos/<título>/` com estrutura completa (visão, roadmap, riscos)    |
+| **Busca**            | `/busca "<termo>" [opções]`           | Busca no vault via grep + filtro frontmatter; retorna top 5 arquivos com metadados         |
+| **Lista área**       | `/acha <palavra-chave>`               | Lista arquivos da área via Tabela de Roteamento (ex: `/acha projetos`)                     |
+| **Move para área**   | `/move "<nota>" <área>`               | Move nota do Inbox para área: atualiza `area:`, `status: ativo`, `updated:`, move arquivo  |
+| **Abre nota**        | `/abre "<caminho ou título>"`         | Lê e mostra conteúdo completo da nota no chat                                              |
+| **Link bidirecional**| `/link "<nota A>" "<nota B>"`         | Adiciona `[[B]]` em A e `[[A]]` em B na seção Conexões + atualiza `updated`                |
+| **Gerencia tags**    | `/tag "<nota>" +tag1 -tag2`           | Adiciona/remove tags no frontmatter + atualiza `updated`                                   |
+| **Muda status**      | `/status "<nota>" <novo>`             | Muda `status:` (inbox|ativo|arquivado|concluido) + `updated`; move se `arquivado`       |
+| **Lista projetos**   | `/projetos`                           | Mostra projetos ativos com fase, marcos, status (lê `00-visao.md` de cada)                 |
+| **Mostra inbox**     | `/inbox`                              | Lista `00-Inbox/` com idade (via `created`) + flag > 7 dias                                |
+| **Daily de hoje**    | `/hoje`                               | Cria (se não existe) + mostra daily de hoje                                                |
 
 ### Regras dos comandos
 - Separador: ` :: ` (dois pontos com espaços) — tudo antes = título, tudo depois = conteúdo opcional
@@ -82,6 +93,26 @@ updated: YYYYMMDD-HHMM
 - Arquivo nasce em `00-Inbox/` salvo se especificar área: `/nr trabalho: Título :: conteúdo`
 - Após criar, **eu te mostro o caminho do arquivo criado**
 
+### Busca (`/busca`) — Detalhamento
+
+**Sintaxe:**
+```
+/busca "<termo>"                    # Busca no vault todo
+/busca "<termo>" --area projetos    # Busca só em 30-Projetos/
+/busca "<termo>" --area inbox       # Busca só em 00-Inbox/
+/busca "<termo>" --tipo decisao     # Filtra por type: (nota|decisao|projeto|plano|risco|backlog|meeting|retro|entregavel|daily)
+/busca "<termo>" --limit 10         # Máximo de resultados (padrão: 5)
+```
+
+**O que faz:**
+1. Usa `grep -r -i` no caminho resolvido pela `--area` (ou vault todo)
+2. Lê frontmatter de cada arquivo único encontrado
+3. Filtra por `--tipo` se informado (compara `type:` do frontmatter)
+4. Retorna top N com: caminho relativo, `title`, `area`, `type`, `status`, `tags`, `updated`, preview da linha que casou
+
+**Áreas válidas:** `projetos`, `trabalho`, `estudos`, `pessoal`, `inbox`, `daily`, `templates`
+**Tipos válidos:** `nota`, `meeting`, `decisao`, `estudo`, `ideia`, `daily`, `projeto`, `plano`, `risco`, `backlog`, `meeting`, `retro`, `entregavel`
+
 ### Exemplos
 ```
 /nr Teste Novamente :: Agora é um teste mais completo
@@ -90,4 +121,18 @@ updated: YYYYMMDD-HHMM
 /nn Estudo Rust :: Resumo ownership e borrowing
 /nd
 /ndc Escolher DB :: Postgres vs SQLite para projeto X
+/np Site Pessoal :: Portfolio + blog com Astro
+/busca "rust"
+/busca "frontmatter" --area projetos --tipo decisao
+/busca "mvp" --area projetos --limit 10
+/acha projetos
+/acha inbox
+/move "Teste NR via agente" projetos
+/abre "30-Projetos/Plataforma Pessoal Inteligente/00-visao.md"
+/link "Plataforma Pessoal Inteligente" "Site Pessoal"
+/tag "Teste NR via agente" +ia +automacao -rapida
+/status "Teste NR via agente" ativo
+/projetos
+/inbox
+/hoje
 ```

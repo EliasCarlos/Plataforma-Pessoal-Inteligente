@@ -6,14 +6,14 @@ type: projeto
 tags: [plataforma, ia, obsidian, produtividade, agente]
 status: ativo
 created: 20250115-1000
-updated: 20250120-1430
+updated: 20251210-1150
 objetivo: "Vault Obsidian como memória de agente IA + automações via comandos de chat"
-sucesso: "Agente cria/busca/atualiza notas via /nr, /nn, /ndc, /nd; estrutura de projetos operacional; primeiro projeto real (este) rodando"
+sucesso: "Agente cria/busca/atualiza notas via /nr, /nn, /ndc, /nd, /np, /busca + 9 comandos extras; estrutura de projetos operacional; primeiro projeto real (este) rodando"
 stakeholders: ["Elias"]
 area_responsavel: pessoal
 data_inicio: 2025-01-15
 data_fim_prevista: 2025-03-15
-fase_atual: setup
+fase_atual: execucao
 ---
 
 # Plataforma Pessoal Inteligente

@@ -6,7 +6,7 @@ type: risco
 tags: [projeto, risco]
 status: ativo
 created: 20250115-1100
-updated: 20250120-1430
+updated: 20251210-1150
 projeto: "Plataforma Pessoal Inteligente"
 ---
 
@@ -21,8 +21,8 @@ projeto: "Plataforma Pessoal Inteligente"
 | Probabilidade \ Impacto | Baixo (1) | Médio (2) | Alto (3) | Crítico (4) |
 |-------------------------|-----------|-----------|----------|-------------|
 | **Quase certo (4)** |  | R02 |  |  |
-| **Provável (3)** |  | R01, R03 |  |  |
-| **Possível (2)** | R04 |  | R05 |  |
+| **Provável (3)** |  | R01 |  |  |
+| **Possível (2)** | R04 | R03 | R05 |  |
 | **Raro (1)** |  |  |  |  |
 
 ---
@@ -33,9 +33,9 @@ projeto: "Plataforma Pessoal Inteligente"
 |----|-------|-------------|---------------|-------|------|--------|-----------|-------------------|
 | R01 | Escopo cresce além do MVP | 3 | 2 | 6 | Elias | 🟡 Mitigando | Backlog priorizado, decisões registradas, revisão semanal | Congelar escopo, mover para v2 |
 | R02 | Tempo disponível limitado | 4 | 2 | 8 | Elias | 🟡 Mitigando | Fases time-boxed (1-2 semanas), MVP bem definido | Reduzir escopo, estender prazo |
-| R03 | Agente não executa comandos como esperado | 3 | 3 | 9 | Elias | 🔴 Crítico | Testes manuais frequentes, exemplos no AGENTS.md | Fallback: criar notas manualmente |
+| R03 | Agente não executa comandos como esperado | 2 | 2 | 4 | Elias | 🟢 Resolvido | 6 comandos testados + /busca + 9 extras; AGENTS.md documentado | Fallback: criar notas manualmente |
 | R04 | Obsidian muda API/formato | 2 | 2 | 4 | Elias | 🟢 Monitorando | Usar apenas recursos core/stable, evitar plugins experimentais | Migrar para outro formato se necessário |
-| R05 | Perda de dados do vault | 2 | 4 | 8 | Elias | 🟡 Mitigando | Git sync automático, backup local + nuvem | Restore do backup mais recente |
+| R05 | Perda de dados do vault | 2 | 4 | 8 | Elias | 🟡 Em implementação | Git sync automático (GitHub Actions), backup local + nuvem | Restore do backup mais recente |
 
 > **Score** = Probabilidade × Impacto (1–16). ≥9 = Crítico, 6–8 = Alto, 3–5 = Médio, 1–2 = Baixo.
 
@@ -45,7 +45,9 @@ projeto: "Plataforma Pessoal Inteligente"
 
 | ID | Ação | Responsável | Prazo | Status |
 |----|------|-------------|-------|--------|
-| R03 | Validar todos os comandos /nr, /nn, /ndc, /nd em cenários reais | Elias | 2025-01-22 | 🟡 Em andamento |
+| R05 | Implementar Git sync automático (GitHub Actions) | Elias | 2025-12-15 | 🟡 Em implementação |
+
+> **Nota:** R03 rebaixado para Score 4 (Prob 2 × Impacto 2) após validação completa de 10+ comandos.
 
 ---
 
@@ -55,6 +57,8 @@ projeto: "Plataforma Pessoal Inteligente"
 |------|-------|---------|--------|
 | 2025-01-15 | Criação | Matriz inicial | Kickoff do projeto |
 | 2025-01-20 | Atualização | R03 elevado para crítico | Testes iniciais mostraram gaps |
+| 2025-12-10 | Atualização | R03 rebaixado para resolvido (Score 4) | 10+ comandos validados em cenários reais |
+| 2025-12-10 | Atualização | R05 promovido a crítico | Único risco ≥ 9; Git sync em implementação |
 
 ---
 
