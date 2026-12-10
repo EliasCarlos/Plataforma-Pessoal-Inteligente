@@ -56,8 +56,8 @@ projeto: Plataforma Pessoal Inteligente
 - [x] Comando /busca testado e funcionando
 - [x] Estrutura 30-Projetos operacional
 - [x] Projeto teste "Projeto Teste" criado e validado
-- [ ] Git sync automático (R05)
-- [ ] Retrospectiva Fase 2
+- [x] Retrospectiva Fase 2 (06-retrospectivas/fase-2-planejamento.md)
+- [ ] Git sync via agente (`/sync`) — R05
 - [ ] Meeting notes reais (05-reunioes/)
 - [ ] Integração com ferramentas externas (opcional)
 

@@ -6,7 +6,7 @@ type: risco
 tags: [projeto, risco]
 status: ativo
 created: 20250115-1100
-updated: 20251210-1150
+updated: 20251210-1910
 projeto: "Plataforma Pessoal Inteligente"
 ---
 
@@ -59,6 +59,7 @@ projeto: "Plataforma Pessoal Inteligente"
 | 2025-01-20 | Atualização | R03 elevado para crítico | Testes iniciais mostraram gaps |
 | 2025-12-10 | Atualização | R03 rebaixado para resolvido (Score 4) | 10+ comandos validados em cenários reais |
 | 2025-12-10 | Atualização | R05 promovido a crítico | Único risco ≥ 9; Git sync em implementação |
+| 2025-12-10 | Atualização | Retrospectiva Fase 2 concluída | Ações: `/sync`, `/revisao-semanal`, meeting notes ad-hoc |
 
 ---
 
