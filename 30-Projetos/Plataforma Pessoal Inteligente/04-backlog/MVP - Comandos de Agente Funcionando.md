@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, mvp, agente, automacao]
 status: em_andamento
 created: 20250120-1100
-updated: 20251210-1145
+updated: 20261210-1910
 projeto: "Plataforma Pessoal Inteligente"
 epico: "MVP"
 prioridade: alta

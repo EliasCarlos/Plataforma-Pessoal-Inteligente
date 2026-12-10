@@ -6,7 +6,7 @@ type: projeto
 tags: [plataforma, ia, obsidian, produtividade, agente]
 status: ativo
 created: 20250115-1000
-updated: 20251210-1150
+updated: 20261210-1910
 objetivo: "Vault Obsidian como memória de agente IA + automações via comandos de chat"
 sucesso: "Agente cria/busca/atualiza notas via /nr, /nn, /ndc, /nd, /np, /busca + 9 comandos extras; estrutura de projetos operacional; primeiro projeto real (este) rodando"
 stakeholders: ["Elias"]

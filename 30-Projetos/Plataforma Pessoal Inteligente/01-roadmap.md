@@ -6,7 +6,7 @@ type: plano
 tags: [projeto, roadmap]
 status: ativo
 created: 20250115-1030
-updated: 20251210-1150
+updated: 20261210-1910
 projeto: Plataforma Pessoal Inteligente
 ---
 

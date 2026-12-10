@@ -6,7 +6,7 @@ type: entregavel
 tags: [projeto, entregavel, index]
 status: ativo
 created: 20250120-1400
-updated: 20251210-1910
+updated: 20261210-1910
 projeto: "Plataforma Pessoal Inteligente"
 fase: execucao
 tipo: documento

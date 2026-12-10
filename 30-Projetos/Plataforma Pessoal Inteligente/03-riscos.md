@@ -6,7 +6,7 @@ type: risco
 tags: [projeto, risco]
 status: ativo
 created: 20250115-1100
-updated: 20251210-1910
+updated: 20261210-1910
 projeto: "Plataforma Pessoal Inteligente"
 ---
 

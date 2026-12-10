@@ -6,7 +6,7 @@ type: decisao
 tags: [projeto, adr, estrutura, processo]
 status: ativo
 created: 20250115-1025
-updated: 20250120-1430
+updated: 20261210-1910
 projeto: "Plataforma Pessoal Inteligente"
 numero: "005"
 ---

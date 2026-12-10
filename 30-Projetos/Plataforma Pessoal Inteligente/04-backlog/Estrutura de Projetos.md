@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, projetos, estrutura]
 status: concluido
 created: 20250120-1000
-updated: 20251210-1145
+updated: 20261210-1910
 projeto: "Plataforma Pessoal Inteligente"
 epico: "Estrutura de Projetos"
 prioridade: alta

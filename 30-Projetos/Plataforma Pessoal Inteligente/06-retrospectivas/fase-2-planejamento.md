@@ -6,10 +6,10 @@ type: retro
 tags: [projeto, retrospectiva, fase-2]
 status: ativo
 created: 20251210-1906
-updated: 20251210-1906
+updated: 20261210-1910
 projeto: "Plataforma Pessoal Inteligente"
 fase: "Planejamento"
-data: 2025-12-10
+data: 2026-12-10
 participantes: ["Elias"]
 ---
 
