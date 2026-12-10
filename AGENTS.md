@@ -84,6 +84,7 @@ updated: YYYYMMDD-HHMM
 | **Lista projetos**   | `/projetos`                           | Mostra projetos ativos com fase, marcos, status (lê `00-visao.md` de cada)                 |
 | **Mostra inbox**     | `/inbox`                              | Lista `00-Inbox/` com idade (via `created`) + flag > 7 dias                                |
 | **Daily de hoje**    | `/hoje`                               | Cria (se não existe) + mostra daily de hoje                                                |
+| **Sync (git)**       | `/sync ["mensagem"]`                  | Executa `git add -A && git commit -m "msg" && git push` — commit+push pelo agente          |
 
 ### Regras dos comandos
 - Separador: ` :: ` (dois pontos com espaços) — tudo antes = título, tudo depois = conteúdo opcional
@@ -135,4 +136,6 @@ updated: YYYYMMDD-HHMM
 /projetos
 /inbox
 /hoje
+/sync "feat: nova funcionalidade"
+/sync
 ```
