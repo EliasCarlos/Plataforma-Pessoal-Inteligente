@@ -74,7 +74,7 @@ Opções consideradas: Notion, Roam Research, Logseq, Obsidian, VS Code + markdo
 
 ## Validação
 
-- **Revisar em:** 2025-04-15 (sugestão: 90 dias)
+- **Revisar em:** 2027-03-10 (sugestão: 90 dias)
 - **Critério de revisão:** Vault operacional, agente criando notas, estrutura de projetos funcionando
 
 ---

@@ -89,13 +89,13 @@ versao: "1.2"
 
 ## 📝 Notas de Versão
 
-### v1.2 (2025-12-10)
+### v1.2 (2026-12-10)
 - Retrospectiva Fase 2 concluída (06-retrospectivas/fase-2-planejamento.md)
 - 19/23 entregáveis concluídos
 - Fase 3: Retrospectiva ✅, Git sync (`/sync`) ⚪, Meeting notes ⚪
 - Roadmap atualizado: Retrospectiva ✅, `/sync` pendente
 
-### v1.1 (2025-12-10)
+### v1.1 (2026-12-10)
 - Documentação sincronizada com realidade: Fase 2 ✅, Fase 3 🟡
 - 18/23 entregáveis concluídos
 - 6 comandos base + /busca + 9 comandos extras testados

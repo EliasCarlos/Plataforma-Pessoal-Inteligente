@@ -45,7 +45,7 @@ projeto: "Plataforma Pessoal Inteligente"
 
 | ID | Ação | Responsável | Prazo | Status |
 |----|------|-------------|-------|--------|
-| R05 | Implementar Git sync automático (GitHub Actions) | Elias | 2025-12-15 | 🟡 Em implementação |
+| R05 | Implementar Git sync via agente (`/sync`) | Elias | 2026-12-15 | 🟡 Em implementação |
 
 > **Nota:** R03 rebaixado para Score 4 (Prob 2 × Impacto 2) após validação completa de 10+ comandos.
 
@@ -55,11 +55,11 @@ projeto: "Plataforma Pessoal Inteligente"
 
 | Data | Risco | Mudança | Motivo |
 |------|-------|---------|--------|
-| 2025-01-15 | Criação | Matriz inicial | Kickoff do projeto |
-| 2025-01-20 | Atualização | R03 elevado para crítico | Testes iniciais mostraram gaps |
-| 2025-12-10 | Atualização | R03 rebaixado para resolvido (Score 4) | 10+ comandos validados em cenários reais |
-| 2025-12-10 | Atualização | R05 promovido a crítico | Único risco ≥ 9; Git sync em implementação |
-| 2025-12-10 | Atualização | Retrospectiva Fase 2 concluída | Ações: `/sync`, `/revisao-semanal`, meeting notes ad-hoc |
+| 2026-12-10 | Criação | Matriz inicial | Kickoff do projeto |
+| 2026-12-10 | Atualização | R03 elevado para crítico | Testes iniciais mostraram gaps |
+| 2026-12-10 | Atualização | R03 rebaixado para resolvido (Score 4) | 10+ comandos validados em cenários reais |
+| 2026-12-10 | Atualização | R05 promovido a crítico | Único risco ≥ 9; Git sync em implementação |
+| 2026-12-10 | Atualização | Retrospectiva Fase 2 concluída | Ações: `/sync`, `/revisao-semanal`, meeting notes ad-hoc |
 
 ---
 
