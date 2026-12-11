@@ -6,12 +6,12 @@ type: entregavel
 tags: [projeto, entregavel, index]
 status: ativo
 created: 20250120-1400
-updated: 20261210-1910
+updated: 20261211-0905
 projeto: "Plataforma Pessoal Inteligente"
 fase: execucao
 tipo: documento
 localizacao: "30-Projetos/Plataforma Pessoal Inteligente/07-entregaveis"
-versao: "1.2"
+versao: "1.4"
 ---
 
 # Index de Entregáveis — Plataforma Pessoal Inteligente
@@ -52,8 +52,7 @@ versao: "1.2"
 | Comando /busca validado | teste | — | — | ✅ | Testado |
 | Vault operacional com projeto real | sistema | — | — | ✅ | Projeto teste validado |
 | Retrospectiva Fase 2 | retrospectiva | `../06-retrospectivas/fase-2-planejamento.md` | 1.0 | ✅ | Concluída |
-| Git sync local (commit) | infra | — | — | ✅ | `1ab50ba` |
-| Git push remoto | infra | — | — | ⚪ | `git push` no terminal |
+| Git sync completo (`/sync`) | infra | — | — | ✅ | `95ed311` (commit+push via agente) |
 | Meeting notes reais | meeting | `../05-reunioes/` | — | ⚪ | — |
 
 ### Fase 4 — Encerramento ⚪
@@ -71,9 +70,9 @@ versao: "1.2"
 |------|-------|------------|--------------|-----------|
 | Descoberta | 2 | 2 | 0 | 0 |
 | Planejamento | 12 | 12 | 0 | 0 |
-| Execução | 7 | 6 | 0 | 1 |
+| Execução | 6 | 6 | 0 | 0 |
 | Encerramento | 2 | 0 | 0 | 2 |
-| **Total** | **23** | **20** | **0** | **3** |
+| **Total** | **22** | **20** | **0** | **2** |
 
 ---
 
@@ -89,6 +88,12 @@ versao: "1.2"
 ---
 
 ## 📝 Notas de Versão
+
+### v1.4 (2026-12-11)
+- Git sync completo (`/sync`) — commit + push via agente (SSH config custom)
+- R05 resolvido — nenhum risco crítico restante
+- 20/22 entregáveis concluídos — Fase 3 100%
+- Roadmap, riscos, entregáveis sincronizados: sync completo ✅
 
 ### v1.3 (2026-12-11)
 - Sync status esclarecido: commit local ✅ (`1ab50ba`), push remoto ⚪

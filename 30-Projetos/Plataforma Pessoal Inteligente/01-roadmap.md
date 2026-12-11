@@ -57,8 +57,7 @@ projeto: Plataforma Pessoal Inteligente
 - [x] Estrutura 30-Projetos operacional
 - [x] Projeto teste "Projeto Teste" criado e validado
 - [x] Retrospectiva Fase 2 (06-retrospectivas/fase-2-planejamento.md)
-- [x] Git sync local (commit) — `1ab50ba` — R05
-- [ ] Git push remoto (rodar `git push` no terminal)
+- [x] Git sync completo (`/sync`) — commit + push via agente (SSH config custom) — `95ed311` — R05 ✅
 - [ ] Meeting notes reais (05-reunioes/)
 - [ ] Integração com ferramentas externas (opcional)
 
