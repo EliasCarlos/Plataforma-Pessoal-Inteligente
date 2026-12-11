@@ -8,7 +8,9 @@
 | trabalho | 10-Trabalho/ |
 | estudos | 20-Estudos/ |
 | projetos | 30-Projetos/ |
+| referencia | 40-Referencia/ |
 | pessoal | 50-Pessoal/ |
+| entidades | 60-Entidades/ |
 | daily | 70-Daily/ |
 | templates | 99-Templates/ |
 
@@ -53,11 +55,11 @@ updated: YYYYMMDD-HHMM
 
 ### Valores válidos por campo
 
-| Campo  | Valores aceitos                                                |
-| ------ | -------------------------------------------------------------- |
-| area   | `trabalho`, `estudos`, `projetos`, `pessoal`, `inbox`, `daily` |
-| type   | `nota`, `meeting`, `decisao`, `estudo`, `ideia`, `daily`       |
-| status | `inbox`, `ativo`, `arquivado`                                  |
+| Campo  | Valores aceitos                                                                 |
+| ------ | ------------------------------------------------------------------------------- |
+| area   | `trabalho`, `estudos`, `projetos`, `referencia`, `pessoal`, `entidades`, `inbox`, `daily` |
+| type   | `nota`, `meeting`, `decisao`, `estudo`, `ideia`, `daily`, `projeto`, `plano`, `risco`, `backlog`, `retro`, `entregavel`, `conceito`, `ferramenta`, `pessoa`, `organizacao`, `empresa` |
+| status | `inbox`, `ativo`, `arquivado`, `concluido`, `cancelado`, `pausado`              |
 
 ### Exemplos de `id` / `created` / `updated`
 - Formato: `20250115-1430` (15 jan 2025, 14:30)
@@ -74,6 +76,8 @@ updated: YYYYMMDD-HHMM
 | **Daily de hoje**    | `/nd`                                | Cria/abre daily de hoje em `70-Daily/` com template `_daily.md`                            |
 | **Decisão**          | `/ndc <título> :: <contexto>`         | Cria nota de decisão em `00-Inbox/` com template `_decisao.md`                             |
 | **Novo projeto**     | `/np <título> :: <objetivo>`          | Cria projeto em `30-Projetos/<título>/` com estrutura completa (visão, roadmap, riscos)    |
+| **Nova referência**  | `/nref <título> :: <conteúdo>`        | Cria nota em `40-Referencia/` (conceito/ferramenta) com template `_conceito.md` ou `_ferramenta.md` |
+| **Nova entidade**    | `/nent <título> :: <conteúdo>`        | Cria nota em `60-Entidades/` (pessoa/org/empresa) com template `_pessoa.md`, `_organizacao.md` ou `_empresa.md` |
 | **Busca**            | `/busca "<termo>" [opções]`           | Busca no vault via grep + filtro frontmatter; retorna top 5 arquivos com metadados         |
 | **Lista área**       | `/acha <palavra-chave>`               | Lista arquivos da área via Tabela de Roteamento (ex: `/acha projetos`)                     |
 | **Move para área**   | `/move "<nota>" <área>`               | Move nota do Inbox para área: atualiza `area:`, `status: ativo`, `updated:`, move arquivo  |
@@ -111,8 +115,8 @@ updated: YYYYMMDD-HHMM
 3. Filtra por `--tipo` se informado (compara `type:` do frontmatter)
 4. Retorna top N com: caminho relativo, `title`, `area`, `type`, `status`, `tags`, `updated`, preview da linha que casou
 
-**Áreas válidas:** `projetos`, `trabalho`, `estudos`, `pessoal`, `inbox`, `daily`, `templates`
-**Tipos válidos:** `nota`, `meeting`, `decisao`, `estudo`, `ideia`, `daily`, `projeto`, `plano`, `risco`, `backlog`, `meeting`, `retro`, `entregavel`
+**Áreas válidas:** `projetos`, `trabalho`, `estudos`, `referencia`, `pessoal`, `entidades`, `inbox`, `daily`, `templates`
+**Tipos válidos:** `nota`, `meeting`, `decisao`, `estudo`, `ideia`, `daily`, `projeto`, `plano`, `risco`, `backlog`, `meeting`, `retro`, `entregavel`, `conceito`, `ferramenta`, `pessoa`, `organizacao`, `empresa`
 
 ### Exemplos
 ```
@@ -123,6 +127,10 @@ updated: YYYYMMDD-HHMM
 /nd
 /ndc Escolher DB :: Postgres vs SQLite para projeto X
 /np Site Pessoal :: Portfolio + blog com Astro
+/nref Google :: Empresa de tecnologia, buscador, fundada 1998...
+/nref Git :: Sistema de controle de versão distribuído
+/nent Google (empresa) :: Empresa de tecnologia, Alphabet Inc.
+/nent Elias :: Desenvolvedor, criador desta plataforma
 /busca "rust"
 /busca "frontmatter" --area projetos --tipo decisao
 /busca "mvp" --area projetos --limit 10
