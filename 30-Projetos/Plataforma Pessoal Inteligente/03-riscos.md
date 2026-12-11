@@ -45,7 +45,7 @@ projeto: "Plataforma Pessoal Inteligente"
 
 | ID | Ação | Responsável | Prazo | Status |
 |----|------|-------------|-------|--------|
-| R05 | Implementar Git sync via agente (`/sync`) | Elias | 2026-12-15 | 🟡 Em implementação |
+| R05 | Git push remoto (rodar `git push` no terminal) | Elias | 2026-12-15 | 🟡 Commit local ✅ — Falta push |
 
 > **Nota:** R03 rebaixado para Score 4 (Prob 2 × Impacto 2) após validação completa de 10+ comandos.
 

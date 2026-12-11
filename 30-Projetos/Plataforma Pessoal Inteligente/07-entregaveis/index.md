@@ -52,7 +52,8 @@ versao: "1.2"
 | Comando /busca validado | teste | — | — | ✅ | Testado |
 | Vault operacional com projeto real | sistema | — | — | ✅ | Projeto teste validado |
 | Retrospectiva Fase 2 | retrospectiva | `../06-retrospectivas/fase-2-planejamento.md` | 1.0 | ✅ | Concluída |
-| Git sync via agente (`/sync`) | infra | — | — | ⚪ | — |
+| Git sync local (commit) | infra | — | — | ✅ | `1ab50ba` |
+| Git push remoto | infra | — | — | ⚪ | `git push` no terminal |
 | Meeting notes reais | meeting | `../05-reunioes/` | — | ⚪ | — |
 
 ### Fase 4 — Encerramento ⚪
@@ -70,9 +71,9 @@ versao: "1.2"
 |------|-------|------------|--------------|-----------|
 | Descoberta | 2 | 2 | 0 | 0 |
 | Planejamento | 12 | 12 | 0 | 0 |
-| Execução | 7 | 5 | 0 | 2 |
+| Execução | 7 | 6 | 0 | 1 |
 | Encerramento | 2 | 0 | 0 | 2 |
-| **Total** | **23** | **19** | **0** | **4** |
+| **Total** | **23** | **20** | **0** | **3** |
 
 ---
 
@@ -88,6 +89,12 @@ versao: "1.2"
 ---
 
 ## 📝 Notas de Versão
+
+### v1.3 (2026-12-11)
+- Sync status esclarecido: commit local ✅ (`1ab50ba`), push remoto ⚪
+- Roadmap, riscos e entregáveis atualizados: Git sync local concluído
+- 20/23 entregáveis concluídos
+- Fase 3: Git sync local ✅, push remoto pendente (terminal do usuário)
 
 ### v1.2 (2026-12-10)
 - Retrospectiva Fase 2 concluída (06-retrospectivas/fase-2-planejamento.md)
