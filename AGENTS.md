@@ -90,6 +90,7 @@ updated: YYYYMMDD-HHMM
 | **Mostra inbox**     | `/inbox`                              | Lista `00-Inbox/` com idade (via `created`) + flag > 7 dias                                |
 | **Daily de hoje**    | `/hoje`                               | Cria (se não existe) + mostra daily de hoje                                                |
 | **Sync (git)**       | `/sync ["mensagem"]`                  | Executa `git add -A && git commit -m "msg" && GIT_SSH_COMMAND="ssh -F /tmp/ssh_config" git push` — commit+push pelo agente (com SSH config custom para sandbox) |
+| **Status código**    | `/code-status [projeto] [--update]`   | Lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--update` grava `code_status` no `00-visao.md` |
 
 ### Regras dos comandos
 - Separador: ` :: ` (dois pontos com espaços) — tudo antes = título, tudo depois = conteúdo opcional
@@ -188,3 +189,73 @@ updated: YYYYMMDD-HHMM
 - Acesso ao repo (SSH key ou HTTPS token)
 
 **Regra importante:** `code_folder` **sempre kebab-case** — evita bugs de path com espaços em scripts, configs, URLs.
+
+---
+
+### Comando `/code-status` — Detalhamento
+
+**Sintaxe:**
+```
+/code-status
+/code-status "Nome do Projeto"
+/code-status --update
+/code-status "Nome do Projeto" --update
+```
+
+**O que faz:**
+1. Lista todas as pastas em `90-Code/` (uma por projeto clonado)
+2. Para cada pasta, executa `git status`, `git branch`, `git log` para obter:
+   - **Branch atual**
+   - **Status**: ✅ Clean / ⚠️ Dirty (arquivos modificados/não rastreados)
+   - **Ahead**: commits locais não pushados
+   - **Behind**: commits remotos não pullados
+3. Se `--update` informado: atualiza `code_status` no `00-visao.md` do projeto correspondente
+4. Retorna tabela formatada no chat
+
+**Exemplos:**
+```
+/code-status
+# Lista todos os projetos clonados em 90-Code/
+
+/code-status "Meu App Web"
+# Detalha apenas o projeto "Meu App Web"
+
+/code-status --update
+# Atualiza code_status em todos os 00-visao.md dos projetos clonados
+
+/code-status "Meu App Web" --update
+# Atualiza apenas o projeto especificado
+```
+
+**Saída esperada (exemplo):**
+```
+┌──────────────────┬──────────────────────┬─────────┬────────┬───────┬────────┬────────────────────┐
+│ Projeto          │ Pasta Local          │ Branch  │ Status │ Ahead │ Behind │ Última Verificação │
+├──────────────────┼──────────────────────┼─────────┼────────┼───────┼────────┼────────────────────┤
+│ Meu App Web      │ 90-Code/meu-app-web/ │ main    │ ✅     │ 3     │ 0      │ 20261212-1625      │
+│ API Backend      │ 90-Code/api-backend/ │ develop │ ⚠️ 2   │ 1     │ 2      │ 20261212-1620      │
+│ Site Pessoal     │ *não clonado*        │ —       │ ❌     │ —     │ —      │ —                  │
+└──────────────────┴──────────────────────┴─────────┴────────┴───────┴────────┴────────────────────┘
+```
+
+**Frontmatter `code_status` (quando `--update`):**
+```yaml
+code_status:
+  cloned: true
+  path: "90-Code/meu-app-web"
+  branch: "main"
+  clean: true
+  ahead: 3
+  behind: 0
+  last_check: "20261212-1625"
+```
+
+**Pré-requisitos:**
+- Pasta `90-Code/` existe (criada automaticamente)
+- Projetos com clone local têm seu próprio `.git/` dentro de `90-Code/<code_folder>/`
+- Git disponível no ambiente
+
+**Casos de uso:**
+- **Antes de `/sync`**: Verifica se há código sujo (dirty) em algum projeto
+- **Início do dia**: Identifica projetos `ahead` (precisam push) ou `behind` (precisam pull)
+- **Limpeza**: Encontra clones órfãos não usados há semanas

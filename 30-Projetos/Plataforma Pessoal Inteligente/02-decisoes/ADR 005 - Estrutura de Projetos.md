@@ -92,9 +92,11 @@ Projetos precisam de estrutura padronizada para:
    - `code_folder`: **kebab-case obrigatório** (ex: `meu-projeto`) — nome da pasta em `90-Code/`
    - `code_local_path`: derivado → `90-Code/{{code_folder}}` (ex: `90-Code/meu-projeto`)
    - `deploy_url`: URL de produção/staging (opcional)
+   - `code_status`: objeto auto-preenchido por `/code-status --update` (ver Regra 12)
 9. **Código em `90-Code/`** = gitignored no vault; cada projeto tem seu PRÓPRIO `.git/`
 10. **Fluxo**: `git clone <repo_url> 90-Code/{{code_folder}}` → codar → `git push` → vault documenta decisões
 11. **`code_folder` = kebab-case obrigatório** — evita bugs de path com espaços; gerado automaticamente pelo `/ncode` a partir do título do projeto
+12. **Comando `/code-status`** — lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--update` grava `code_status` no `00-visao.md`
 
 ---
 
@@ -102,7 +104,7 @@ Projetos precisam de estrutura padronizada para:
 
 | Template | Gera | Notas |
 |----------|------|-------|
-| `_projeto.md` | 00-visao.md | Inclui campos `repo_url`, `repo_branch`, `code_folder` (kebab-case), `code_local_path` (derivado), `deploy_url` + seção "Código & Deploy" |
+| `_projeto.md` | 00-visao.md | Inclui campos `repo_url`, `repo_branch`, `code_folder` (kebab-case), `code_local_path` (derivado), `deploy_url`, `code_status` + seção "Código & Deploy" |
 | `_plano.md` | 01-roadmap.md | |
 | `_decisao-projeto.md` | 02-decisoes/ADR XXX.md | |
 | `_risco.md` | 03-riscos.md | |

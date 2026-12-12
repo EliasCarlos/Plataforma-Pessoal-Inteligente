@@ -19,6 +19,7 @@ repo_branch: "main"
 code_folder: ""  # kebab-case, auto-preenchido por /ncode (ex: "meu-projeto")
 code_local_path: ""  # derivado: "90-Code/{{code_folder}}"
 deploy_url: ""
+code_status: {}  # auto-preenchido por /code-status --update
 ---
 
 # {{title}}
