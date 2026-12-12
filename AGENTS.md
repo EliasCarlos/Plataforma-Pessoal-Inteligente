@@ -78,6 +78,7 @@ updated: YYYYMMDD-HHMM
 | **Novo projeto**     | `/np <título> :: <objetivo>`          | Cria projeto em `30-Projetos/<título>/` com estrutura completa (visão, roadmap, riscos)    |
 | **Nova referência**  | `/nref <título> :: <conteúdo>`        | Cria nota em `40-Referencia/` (conceito/ferramenta) com template `_conceito.md` ou `_ferramenta.md` |
 | **Nova entidade**    | `/nent <título> :: <conteúdo>`        | Cria nota em `60-Entidades/` (pessoa/org/empresa) com template `_pessoa.md`, `_organizacao.md` ou `_empresa.md` |
+| **Clona código**     | `/ncode <projeto> :: <repo_url>`      | Clona repo Git em `90-Code/<code_folder>/` (kebab-case) e preenche `repo_url`, `code_folder`, `code_local_path` no `00-visao.md` do projeto |
 | **Busca**            | `/busca "<termo>" [opções]`           | Busca no vault via grep + filtro frontmatter; retorna top 5 arquivos com metadados         |
 | **Lista área**       | `/acha <palavra-chave>`               | Lista arquivos da área via Tabela de Roteamento (ex: `/acha projetos`)                     |
 | **Move para área**   | `/move "<nota>" <área>`               | Move nota do Inbox para área: atualiza `area:`, `status: ativo`, `updated:`, move arquivo  |
@@ -131,6 +132,7 @@ updated: YYYYMMDD-HHMM
 /nref Git :: Sistema de controle de versão distribuído
 /nent Google (empresa) :: Empresa de tecnologia, Alphabet Inc.
 /nent Elias :: Desenvolvedor, criador desta plataforma
+/ncode Meu App :: git@github.com:elias/meu-app.git
 /busca "rust"
 /busca "frontmatter" --area projetos --tipo decisao
 /busca "mvp" --area projetos --limit 10
@@ -147,3 +149,42 @@ updated: YYYYMMDD-HHMM
 /sync "feat: nova funcionalidade"
 /sync
 ```
+
+### Comando `/ncode` — Detalhamento
+
+**Sintaxe:**
+```
+/ncode <nome-do-projeto> :: <repo_url>
+/ncode <nome-do-projeto> :: <repo_url> --branch <branch>
+/ncode <nome-do-projeto> :: <repo_url> --folder <code_folder>
+```
+
+**O que faz:**
+1. Verifica se projeto existe em `30-Projetos/<nome-do-projeto>/`
+2. Gera `code_folder` = **kebab-case** do título (ex: "Meu App" → `meu-app`) — ou usa `--folder` se informado
+3. Executa `git clone <repo_url> 90-Code/<code_folder>/`
+4. Atualiza `00-visao.md` do projeto com:
+   - `repo_url`: URL informada
+   - `repo_branch`: branch (padrão: `main` ou via `--branch`)
+   - `code_folder`: kebab-case gerado (ex: `meu-app`)
+   - `code_local_path`: derivado → `90-Code/{{code_folder}}` (ex: `90-Code/meu-app`)
+5. Mostra confirmação com próximos passos
+
+**Exemplos:**
+```
+/ncode Meu App :: git@github.com:elias/meu-app.git
+# → code_folder: "meu-app", clona em 90-Code/meu-app/
+
+/ncode Meu App :: https://github.com/elias/meu-app.git --branch develop
+# → branch: develop
+
+/ncode Meu App :: git@github.com:elias/meu-app.git --folder meu-app-custom
+# → code_folder: "meu-app-custom" (sobrescreve kebab-case automático)
+```
+
+**Pré-requisitos:**
+- Projeto já criado via `/np` (tem `00-visao.md` em `30-Projetos/`)
+- Git disponível no ambiente
+- Acesso ao repo (SSH key ou HTTPS token)
+
+**Regra importante:** `code_folder` **sempre kebab-case** — evita bugs de path com espaços em scripts, configs, URLs.

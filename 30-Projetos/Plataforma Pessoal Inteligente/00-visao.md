@@ -6,7 +6,7 @@ type: projeto
 tags: [plataforma, ia, obsidian, produtividade, agente]
 status: ativo
 created: 20250115-1000
-updated: 20261210-1910
+updated: 20261212-1120
 objetivo: "Vault Obsidian como memória de agente IA + automações via comandos de chat"
 sucesso: "Agente cria/busca/atualiza notas via /nr, /nn, /ndc, /nd, /np, /busca + 9 comandos extras; estrutura de projetos operacional; primeiro projeto real (este) rodando"
 stakeholders: ["Elias"]
@@ -14,6 +14,11 @@ area_responsavel: pessoal
 data_inicio: 2025-01-15
 data_fim_prevista: 2025-03-15
 fase_atual: execucao
+repo_url: "https://github.com/elias/Plataforma-Pessoal-Inteligente"
+repo_branch: "main"
+code_folder: "plataforma-pessoal-inteligente"
+code_local_path: "90-Code/plataforma-pessoal-inteligente"
+deploy_url: ""
 ---
 
 # Plataforma Pessoal Inteligente
@@ -56,6 +61,24 @@ Agente cria/busca/atualiza notas via /nr, /nn, /ndc, /nd; estrutura de projetos 
 | Planejamento | 2025-01-20 | 2025-01-27 | 🟡 Em andamento |
 | Execução | 2025-01-27 | 2025-03-01 | ⚪ Pendente |
 | Encerramento | 2025-03-01 | 2025-03-15 | ⚪ Pendente |
+
+---
+
+## 💻 Código & Deploy
+
+> **Convenção:** Documentação versionada no vault (`30-Projetos/`); código versionado em repo próprio (GitHub/GitLab).
+> Clone local em `90-Code/<code_folder>/` (gitignored no vault) com seu próprio `.git/`.
+> **Regra:** `code_folder` = **kebab-case obrigatório** (ex: `meu-app-web`).
+
+| Campo | Valor | Descrição |
+|-------|-------|-----------|
+| **Repo URL** | `https://github.com/elias/Plataforma-Pessoal-Inteligente` | GitHub (este próprio vault) |
+| **Branch Principal** | `main` | Branch de produção |
+| **Pasta Código (kebab-case)** | `plataforma-pessoal-inteligente` | Nome da pasta em `90-Code/` (kebab-case) |
+| **Caminho Local** | `90-Code/plataforma-pessoal-inteligente` | Derivado: `90-Code/{{code_folder}}` — *(vault é o próprio repo)* |
+| **Deploy URL** | — | N/A (vault local) |
+
+> **Nota:** Este projeto é o próprio vault (dogfooding). O "código" são os arquivos markdown, templates, AGENTS.md versionados neste mesmo repo. O `code_folder` segue a convenção para consistência com futuros projetos.
 
 ---
 

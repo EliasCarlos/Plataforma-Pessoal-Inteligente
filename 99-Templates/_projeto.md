@@ -14,6 +14,11 @@ area_responsavel: pessoal
 data_inicio: {{date:YYYY-MM-DD}}
 data_fim_prevista: ""
 fase_atual: descoberta
+repo_url: ""
+repo_branch: "main"
+code_folder: ""  # kebab-case, auto-preenchido por /ncode (ex: "meu-projeto")
+code_local_path: ""  # derivado: "90-Code/{{code_folder}}"
+deploy_url: ""
 ---
 
 # {{title}}
@@ -56,6 +61,24 @@ fase_atual: descoberta
 | Planejamento |  |  | ⚪ Pendente |
 | Execução |  |  | ⚪ Pendente |
 | Encerramento |  |  | ⚪ Pendente |
+
+---
+
+## 💻 Código & Deploy
+
+> **Convenção:** Documentação versionada no vault (`30-Projetos/`); código versionado em repo próprio (GitHub/GitLab).
+> Clone local em `90-Code/<code_folder>/` (gitignored no vault) com seu próprio `.git/`.
+> **Regra:** `code_folder` = **kebab-case obrigatório** (ex: `meu-app-web`). Evita bugs de path com espaços.
+
+| Campo | Valor | Descrição |
+|-------|-------|-----------|
+| **Repo URL** | `{{repo_url}}` | GitHub/GitLab (ex: `https://github.com/user/repo` ou `git@github.com:user/repo.git`) |
+| **Branch Principal** | `{{repo_branch}}` | Branch de produção (padrão: `main`) |
+| **Pasta Código (kebab-case)** | `{{code_folder}}` | Nome da pasta em `90-Code/` (ex: `meu-projeto`) — **obrigatório kebab-case** |
+| **Caminho Local** | `{{code_local_path}}` | Derivado: `90-Code/{{code_folder}}` (ex: `90-Code/meu-projeto`) |
+| **Deploy URL** | `{{deploy_url}}` | URL de produção/staging (ex: `https://app.vercel.app`) |
+
+> **Fluxo:** `git clone <repo_url> 90-Code/{{code_folder}}` → codar → `git push` → vault documenta decisões em `02-decisoes/`.
 
 ---
 
