@@ -90,7 +90,7 @@ updated: YYYYMMDD-HHMM
 | **Mostra inbox**     | `/inbox`                              | Lista `00-Inbox/` com idade (via `created`) + flag > 7 dias                                |
 | **Daily de hoje**    | `/hoje`                               | Cria (se não existe) + mostra daily de hoje                                                |
 | **Sync (git)**       | `/sync ["mensagem"]`                  | Executa `git add -A && git commit -m "msg" && GIT_SSH_COMMAND="ssh -F /tmp/ssh_config" git push` — commit+push pelo agente (com SSH config custom para sandbox) |
-| **Status código**    | `/code-status [projeto] [--update]`   | Lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--update` grava `code_status` no `00-visao.md` |
+| **Status código**    | `/code-status [projeto] [--all] [--update]` | Lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--all` inclui projetos não clonados de `30-Projetos/`; `--update` grava `code_status` no `00-visao.md` |
 
 ### Regras dos comandos
 - Separador: ` :: ` (dois pontos com espaços) — tudo antes = título, tudo depois = conteúdo opcional
@@ -198,36 +198,59 @@ updated: YYYYMMDD-HHMM
 ```
 /code-status
 /code-status "Nome do Projeto"
+/code-status --all
 /code-status --update
 /code-status "Nome do Projeto" --update
+/code-status --all --update
 ```
 
 **O que faz:**
-1. Lista todas as pastas em `90-Code/` (uma por projeto clonado)
-2. Para cada pasta, executa `git status`, `git branch`, `git log` para obter:
+1. **Sem `--all`**: Lista apenas pastas em `90-Code/` (projetos clonados)
+2. **Com `--all`**: Lista TODOS os projetos de `30-Projetos/` + status do clone local
+   - Projetos clonados: mostra branch, status, ahead/behind (como antes)
+   - Projetos NÃO clonados: mostra ❌ Não clonado, com `code_folder` sugerido (kebab-case do título)
+3. Para cada pasta clonada, executa `git status`, `git branch`, `git log` para obter:
    - **Branch atual**
    - **Status**: ✅ Clean / ⚠️ Dirty (arquivos modificados/não rastreados)
    - **Ahead**: commits locais não pushados
    - **Behind**: commits remotos não pullados
-3. Se `--update` informado: atualiza `code_status` no `00-visao.md` do projeto correspondente
-4. Retorna tabela formatada no chat
+4. Se `--update` informado: atualiza `code_status` no `00-visao.md` do projeto correspondente
+5. Retorna tabela formatada no chat
 
 **Exemplos:**
 ```
 /code-status
-# Lista todos os projetos clonados em 90-Code/
+# Lista apenas projetos CLONADOS em 90-Code/
+
+/code-status --all
+# Lista TODOS os projetos (30-Projetos/) + status do clone
+# Inclui projetos não clonados com ❌ e code_folder sugerido
 
 /code-status "Meu App Web"
-# Detalha apenas o projeto "Meu App Web"
+# Detalha apenas o projeto "Meu App Web" (precisa estar clonado)
 
 /code-status --update
-# Atualiza code_status em todos os 00-visao.md dos projetos clonados
+# Atualiza code_status em todos os 00-visao.md dos projetos CLONADOS
+
+/code-status --all --update
+# Atualiza code_status em TODOS os projetos (clonados + não clonados)
+# Não clonados recebem: cloned: false, path: null, etc.
 
 /code-status "Meu App Web" --update
 # Atualiza apenas o projeto especificado
 ```
 
-**Saída esperada (exemplo):**
+**Saída esperada — `/code-status` (apenas clonados):**
+```
+┌──────────────────┬──────────────────────┬─────────┬────────┬───────┬────────┬────────────────────┐
+│ Projeto          │ Pasta Local          │ Branch  │ Status │ Ahead │ Behind │ Última Verificação │
+├──────────────────┼──────────────────────┼─────────┼────────┼───────┼────────┼────────────────────┤
+│ Meu App Web      │ 90-Code/meu-app-web/ │ main    │ ✅     │ 3     │ 0      │ 20261212-1625      │
+│ API Backend      │ 90-Code/api-backend/ │ develop │ ⚠️ 2   │ 1     │ 2      │ 20261212-1620      │
+└──────────────────┴──────────────────────┴─────────┴────────┴───────┴────────┴────────────────────┘
+```
+
+**Saída esperada — `/code-status --all` (todos os projetos):**
 ```
 ┌──────────────────┬──────────────────────┬─────────┬────────┬───────┬────────┬────────────────────┐
 │ Projeto          │ Pasta Local          │ Branch  │ Status │ Ahead │ Behind │ Última Verificação │
@@ -235,8 +258,10 @@ updated: YYYYMMDD-HHMM
 │ Meu App Web      │ 90-Code/meu-app-web/ │ main    │ ✅     │ 3     │ 0      │ 20261212-1625      │
 │ API Backend      │ 90-Code/api-backend/ │ develop │ ⚠️ 2   │ 1     │ 2      │ 20261212-1620      │
 │ Site Pessoal     │ *não clonado*        │ —       │ ❌     │ —     │ —      │ —                  │
+│ Dashboard Admin  │ *não clonado*        │ —       │ ❌     │ —     │ —      │ —                  │
 └──────────────────┴──────────────────────┴─────────┴────────┴───────┴────────┴────────────────────┘
 ```
+> **Nota:** Projetos não clonados mostram `code_folder` sugerido (kebab-case do título) na coluna "Pasta Local" quando há `code_folder` preenchido no `00-visao.md`.
 
 **Frontmatter `code_status` (quando `--update`):**
 ```yaml

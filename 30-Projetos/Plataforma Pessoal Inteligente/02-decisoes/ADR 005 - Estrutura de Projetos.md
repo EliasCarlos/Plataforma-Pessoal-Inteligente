@@ -96,7 +96,7 @@ Projetos precisam de estrutura padronizada para:
 9. **Código em `90-Code/`** = gitignored no vault; cada projeto tem seu PRÓPRIO `.git/`
 10. **Fluxo**: `git clone <repo_url> 90-Code/{{code_folder}}` → codar → `git push` → vault documenta decisões
 11. **`code_folder` = kebab-case obrigatório** — evita bugs de path com espaços; gerado automaticamente pelo `/ncode` a partir do título do projeto
-12. **Comando `/code-status`** — lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--update` grava `code_status` no `00-visao.md`
+12. **Comando `/code-status`** — lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--all` inclui projetos não clonados de `30-Projetos/`; `--update` grava `code_status` no `00-visao.md`
 
 ---
 
