@@ -259,3 +259,70 @@ code_status:
 - **Antes de `/sync`**: Verifica se há código sujo (dirty) em algum projeto
 - **Início do dia**: Identifica projetos `ahead` (precisam push) ou `behind` (precisam pull)
 - **Limpeza**: Encontra clones órfãos não usados há semanas
+
+---
+
+### Estrutura do Objeto `code_status` (Frontmatter)
+
+Preenchido automaticamente por `/code-status --update` no `00-visao.md` de cada projeto.
+
+```yaml
+code_status:
+  cloned: true              # boolean — projeto tem clone local em 90-Code/
+  path: "90-Code/meu-app"   # string — caminho relativo do clone local
+  branch: "main"            # string — branch atual do repo local
+  clean: true               # boolean — true = sem mudanças não commitadas; false = dirty
+  ahead: 3                  # number — commits locais não pushados (0 = sincronizado)
+  behind: 0                 # number — commits remotos não pullados (0 = sincronizado)
+  last_check: "20261212-1635"  # string — timestamp YYYYMMDD-HHMM da última verificação
+```
+
+#### Detalhamento dos Campos
+
+| Campo | Tipo | Obrigatório | Descrição |
+|-------|------|-------------|-----------|
+| `cloned` | `boolean` | ✅ | `true` se pasta existe em `90-Code/` com `.git/`; `false` se não clonado |
+| `path` | `string` | ✅ se `cloned=true` | Caminho relativo: `90-Code/<code_folder>/` |
+| `branch` | `string` | ✅ se `cloned=true` | Nome da branch atual (`git rev-parse --abbrev-ref HEAD`) |
+| `clean` | `boolean` | ✅ se `cloned=true` | `true` = `git status --porcelain` vazio; `false` = há mudanças |
+| `ahead` | `number` (int ≥ 0) | ✅ se `cloned=true` | Commits à frente do remote (`git log --oneline @{u}..HEAD \| wc -l`) |
+| `behind` | `number` (int ≥ 0) | ✅ se `cloned=true` | Commits atrás do remote (`git log --oneline HEAD..@{u} \| wc -l`) |
+| `last_check` | `string` | ✅ | Timestamp da execução do `/code-status --update` (formato `YYYYMMDD-HHMM`) |
+
+#### Valores Quando NÃO Clonado (`cloned: false`)
+
+```yaml
+code_status:
+  cloned: false
+  path: null
+  branch: null
+  clean: null
+  ahead: null
+  behind: null
+  last_check: "20261212-1635"
+```
+
+> **Regra:** Campos `null` quando `cloned: false` — facilita queries (ex: `code_status.cloned = true`).
+
+---
+
+#### Exemplos de Uso em Buscas (Futuro: `/busca` com Queries Estruturadas)
+
+```bash
+# Projetos com clone local
+/busca "code_status.cloned:true" --area projetos --tipo projeto
+
+# Projetos com código sujo (dirty)
+/busca "code_status.clean:false" --area projetos --tipo projeto
+
+# Projetos precisando push (ahead > 0)
+/busca "code_status.ahead:>0" --area projetos --tipo projeto
+
+# Projetos precisando pull (behind > 0)
+/busca "code_status.behind:>0" --area projetos --tipo projeto
+
+# Projetos não clonados
+/busca "code_status.cloned:false" --area projetos --tipo projeto
+```
+
+> **Nota:** Requer suporte a queries numéricas/booleanas no `/busca` (planejado para P6).
