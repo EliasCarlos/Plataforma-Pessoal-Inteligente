@@ -97,6 +97,7 @@ Projetos precisam de estrutura padronizada para:
 10. **Fluxo**: `git clone <repo_url> 90-Code/{{code_folder}}` → codar → `git push` → vault documenta decisões
 11. **`code_folder` = kebab-case obrigatório** — evita bugs de path com espaços; gerado automaticamente pelo `/ncode` a partir do título do projeto
 12. **Comando `/code-status`** — lista clones em `90-Code/` com branch, status (clean/dirty), ahead/behind; `--all` inclui projetos não clonados de `30-Projetos/`; `--update` grava `code_status` no `00-visao.md`
+13. **Comando `/busca`** — suporta queries estruturadas no frontmatter (ex: `code_status.ahead:>0`, `repo_url:*`, `code_status.clean:false`) com operadores `:`, `:>`, `:<`, `:>=`, `:<=`, `:!=`, `:*`, `:!`; combina com busca textual tradicional
 
 ---
 

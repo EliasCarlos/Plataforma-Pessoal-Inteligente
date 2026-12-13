@@ -102,7 +102,7 @@ updated: YYYYMMDD-HHMM
 
 ### Busca (`/busca`) — Detalhamento
 
-**Sintaxe:**
+**Sintaxe — Busca Textual (compatível):**
 ```
 /busca "<termo>"                    # Busca no vault todo
 /busca "<termo>" --area projetos    # Busca só em 30-Projetos/
@@ -111,14 +111,100 @@ updated: YYYYMMDD-HHMM
 /busca "<termo>" --limit 10         # Máximo de resultados (padrão: 5)
 ```
 
-**O que faz:**
-1. Usa `grep -r -i` no caminho resolvido pela `--area` (ou vault todo)
-2. Lê frontmatter de cada arquivo único encontrado
-3. Filtra por `--tipo` se informado (compara `type:` do frontmatter)
-4. Retorna top N com: caminho relativo, `title`, `area`, `type`, `status`, `tags`, `updated`, preview da linha que casou
+**Sintaxe — Queries Estruturadas (NOVO P6):**
+```
+/busca "campo:valor"                    # Igualdade exata
+/busca "campo:>:valor"                  # Maior que (números)
+/busca "campo:<:valor"                  # Menor que (números)
+/busca "campo:>=:valor"                 # Maior ou igual
+/busca "campo:<=:valor"                 # Menor ou igual
+/busca "campo:!=:valor"                 # Diferente
+/busca "campo:*"                        # Campo existe (não vazio)
+/busca "campo:!"                        # Campo não existe (vazio/ausente)
+/busca "campo1:valor1 campo2:>valor2"   # Múltiplos filtros (AND implícito)
+/busca "campo:valor" --area projetos    # Combina com --area/--tipo/--limit
+```
+
+**Operadores Suportados:**
+
+| Operador | Sintaxe | Exemplo | Tipos Aplicáveis |
+|----------|---------|---------|------------------|
+| Igualdade | `campo:valor` | `code_status.cloned:true` | string, boolean, number |
+| Maior que | `campo:>:valor` | `code_status.ahead:>0` | number |
+| Menor que | `campo:<:valor` | `code_status.behind:<:5` | number |
+| Maior/igual | `campo:>=:valor` | `code_status.ahead:>=:3` | number |
+| Menor/igual | `campo:<=:valor` | `code_status.behind:<=:1` | number |
+| Diferente | `campo:!=:valor` | `code_status.clean:!=:true` | string, boolean, number |
+| Existe | `campo:*` | `repo_url:*` | string |
+| Não existe | `campo:!` | `deploy_url:!` | string |
+
+**Campos Disponíveis Para Query (Projetos):**
+
+| Campo | Tipo | Exemplo |
+|-------|------|---------|
+| `repo_url` | string | `repo_url:*` |
+| `repo_branch` | string | `repo_branch:main` |
+| `code_folder` | string | `code_folder:meu-app` |
+| `code_local_path` | string | `code_local_path:*` |
+| `deploy_url` | string | `deploy_url:https://*` |
+| `code_status.cloned` | boolean | `code_status.cloned:true` |
+| `code_status.path` | string | `code_status.path:*` |
+| `code_status.branch` | string | `code_status.branch:main` |
+| `code_status.clean` | boolean | `code_status.clean:false` |
+| `code_status.ahead` | number | `code_status.ahead:>0` |
+| `code_status.behind` | number | `code_status.behind:>0` |
+| `code_status.last_check` | string (timestamp) | `code_status.last_check:>20261210` |
+| `title` | string | `title:Meu App` |
+| `tags` | array | `tags:projeto` (contém tag) |
+| `status` | string | `status:ativo` |
+| `area` | string | `area:projetos` |
+| `type` | string | `type:projeto` |
+| `created` | timestamp | `created:>20260101` |
+| `updated` | timestamp | `updated:>20261201` |
+
+**O que faz (Queries Estruturadas):**
+1. Parseia query estruturada se detectar operadores (`:`, `:>`, `:<`, `:!`, `:*`)
+2. Usa `glob` para listar arquivos na área (ou vault todo)
+3. Lê frontmatter YAML de cada arquivo
+4. Aplica filtros estruturados no objeto frontmatter (acesso aninhado via `.`)
+5. Se termo textual também presente: faz `grep` no conteúdo E filtra frontmatter
+6. Retorna top N com: caminho, `title`, `area`, `type`, `status`, `tags`, `updated`, matched fields
 
 **Áreas válidas:** `projetos`, `trabalho`, `estudos`, `referencia`, `pessoal`, `entidades`, `inbox`, `daily`, `templates`
 **Tipos válidos:** `nota`, `meeting`, `decisao`, `estudo`, `ideia`, `daily`, `projeto`, `plano`, `risco`, `backlog`, `meeting`, `retro`, `entregavel`, `conceito`, `ferramenta`, `pessoa`, `organizacao`, `empresa`
+
+**Exemplos — Queries Estruturadas:**
+```
+/busca "code_status.cloned:true" --area projetos --tipo projeto
+# Projetos com clone local em 90-Code/
+
+/busca "code_status.clean:false" --area projetos --tipo projeto
+# Projetos com código sujo (precisam commit)
+
+/busca "code_status.ahead:>0" --area projetos --tipo projeto
+# Projetos precisando push (commits locais não enviados)
+
+/busca "code_status.behind:>0" --area projetos --tipo projeto
+# Projetos precisando pull (atrasados vs remote)
+
+/busca "code_status.clean:true code_status.ahead:0 code_status.behind:0" --area projetos --tipo projeto
+# Projetos perfeitamente sincronizados
+
+/busca "repo_url:!" --area projetos --tipo projeto
+# Projetos sem repo configurado
+
+/busca "deploy_url:*" --area projetos --tipo projeto
+# Projetos com deploy configurado
+
+/busca "code_status.clean:false OR code_status.ahead:>0" --area projetos --tipo projeto
+# Projetos problemáticos (sujo OU precisam push) — OR futuro
+
+/busca "rust" --area projetos --tipo projeto
+# Busca textual tradicional (compatível)
+
+/busca "rust code_status.cloned:true" --area projetos --tipo projeto
+# Híbrido: textual "rust" E query estruturada
+```
 
 ### Exemplos
 ```
