@@ -14,12 +14,12 @@ area_responsavel: pessoal
 data_inicio: {{date:YYYY-MM-DD}}
 data_fim_prevista: ""
 fase_atual: descoberta
-repo_url: ""
-repo_branch: "main"
-code_folder: ""  # kebab-case, auto-preenchido por /ncode (ex: "meu-projeto")
-code_local_path: ""  # derivado: "90-Code/{{code_folder}}"
-deploy_url: ""
-code_status: {}  # auto-preenchido por /code-status --update
+repo_url: ""           # ex: "https://github.com/usuario/repo" ou "git@github.com:usuario/repo.git"
+repo_branch: "main"    # ex: "main", "develop", "release/v1.0"
+code_folder: ""        # kebab-case, auto-preenchido por /ncode (ex: "meu-projeto", "api-backend")
+code_local_path: ""    # derivado: "90-Code/{{code_folder}}" (ex: "90-Code/meu-projeto")
+deploy_url: ""         # ex: "https://app.vercel.app", "https://api.exemplo.com"
+code_status: {}        # auto-preenchido por /code-status --update
 ---
 
 # {{title}}
