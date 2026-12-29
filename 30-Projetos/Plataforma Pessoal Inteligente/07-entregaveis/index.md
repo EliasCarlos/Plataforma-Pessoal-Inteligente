@@ -6,12 +6,12 @@ type: entregavel
 tags: [projeto, entregavel, index]
 status: ativo
 created: 20250120-1400
-updated: 20261229-0716
+updated: 20261229-0720
 projeto: "Plataforma Pessoal Inteligente"
 fase: planejamento
 tipo: documento
 localizacao: "30-Projetos/Plataforma Pessoal Inteligente/07-entregaveis"
-versao: "1.2"
+versao: "1.3"
 ---
 
 # Index de Entregáveis — Plataforma Pessoal Inteligente
@@ -29,11 +29,11 @@ versao: "1.2"
 | Charter do Projeto | documento | `../00-visao.md` | 1.0 | ✅ | Revisado |
 | Matriz de Riscos Inicial | documento | `../03-riscos.md` | 1.0 | ✅ | Revisado |
 
-### Fase 2 — Planejamento 🟡
+### Fase 2 — Planejamento ✅ Concluída
 
 | Entregável | Tipo | Localização | Versão | Status | Validação |
 |------------|------|-------------|--------|--------|-----------|
-| Roadmap Detalhado | documento | `../01-roadmap.md` | 1.0 | 🟡 | Em revisão |
+| Roadmap Detalhado | documento | `../01-roadmap.md` | 1.0 | ✅ | Revisado |
 | ADR 001: Vault Obsidian | decisão | `../02-decisoes/ADR 001 - Escolha do Vault Obsidian.md` | 1.0 | ✅ | Aprovado |
 | ADR 002: Estrutura Pastas | decisão | `../02-decisoes/ADR 002 - Estrutura de Pastas Padrao.md` | 1.0 | ✅ | Aprovado |
 | ADR 003: Frontmatter | decisão | `../02-decisoes/ADR 003 - Formato de Frontmatter Obrigatorio.md` | 1.0 | ✅ | Aprovado |
@@ -65,10 +65,10 @@ versao: "1.2"
 | Fase | Total | Concluídos | Em Andamento | Pendentes |
 |------|-------|------------|--------------|-----------|
 | Descoberta | 2 | 2 | 0 | 0 |
-| Planejamento | 12 | 11 | 0 | 1 |
+| Planejamento | 12 | 12 | 0 | 0 |
 | Execução | 2 | 1 | 0 | 1 |
 | Encerramento | 2 | 0 | 0 | 2 |
-| **Total** | **18** | **14** | **0** | **4** |
+| **Total** | **18** | **15** | **0** | **3** |
 
 ---
 
@@ -101,3 +101,8 @@ versao: "1.2"
 - Backlog Épico: Estrutura Projetos marcado como concluído
 - Fase 3 marco "Estrutura 30-Projetos funcionando" marcado como concluído no roadmap
 - 14/18 entregáveis concluídos ou em andamento
+
+### v1.3 (2026-12-29)
+- Fase 2 — Planejamento marcada como concluída no roadmap e index
+- Roadmap Detalhado de "Em revisão" para "Revisado"
+- Resumo de entregáveis ajustado: 15/18 concluídos, 3 pendentes

@@ -6,7 +6,7 @@ type: plano
 tags: [projeto, roadmap]
 status: ativo
 created: 20250115-1030
-updated: 20261229-0716
+updated: 20261229-0720
 projeto: Plataforma Pessoal Inteligente
 ---
 
@@ -40,15 +40,15 @@ projeto: Plataforma Pessoal Inteligente
 - [x] Riscos iniciais (03-riscos.md)
 - [x] Stakeholders alinhados
 
-### Fase 2 — Planejamento 🟡
+### Fase 2 — Planejamento ✅ Concluída
 
 - [x] ADR 001: Escolha do vault Obsidian
 - [x] ADR 002: Estrutura de pastas padrão
 - [x] ADR 003: Formato de frontmatter obrigatório
 - [x] ADR 004: Comandos de agente (/nr, /nn, /ndc, /nd)
 - [x] ADR 005: Estrutura de projetos (esta pasta)
-- [ ] Setup do vault (templates, comandos, AGENTS.md) — **EM ANDAMENTO**
-- [ ] Backlog inicial (04-backlog/)
+- [x] Setup do vault (templates, comandos, AGENTS.md)
+- [x] Backlog inicial (04-backlog/)
 
 ### Fase 3 — Execução ⚪
 
