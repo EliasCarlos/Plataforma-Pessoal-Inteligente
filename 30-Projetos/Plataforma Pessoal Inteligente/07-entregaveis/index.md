@@ -6,12 +6,12 @@ type: entregavel
 tags: [projeto, entregavel, index]
 status: ativo
 created: 20250120-1400
-updated: 20261229-0702
+updated: 20261229-0716
 projeto: "Plataforma Pessoal Inteligente"
 fase: planejamento
 tipo: documento
 localizacao: "30-Projetos/Plataforma Pessoal Inteligente/07-entregaveis"
-versao: "1.1"
+versao: "1.2"
 ---
 
 # Index de Entregáveis — Plataforma Pessoal Inteligente
@@ -41,7 +41,7 @@ versao: "1.1"
 | ADR 005: Estrutura Projetos | decisão | `../02-decisoes/ADR 005 - Estrutura de Projetos.md` | 1.0 | ✅ | Aprovado |
 | Templates de Projeto (8) | template | `../../99-Templates/_projeto.md` etc | 1.0 | ✅ | Testados |
 | Backlog Épico: Setup Inicial | backlog | `../04-backlog/Estrutura Base do Vault.md` | 1.0 | ✅ | Concluído |
-| Backlog Épico: Estrutura Projetos | backlog | `../04-backlog/Estrutura de Projetos.md` | 1.0 | 🟡 | Em andamento |
+| Backlog Épico: Estrutura Projetos | backlog | `../04-backlog/Estrutura de Projetos.md` | 1.0 | ✅ | Concluído |
 | Backlog Épico: MVP Comandos | backlog | `../04-backlog/MVP - Comandos de Agente Funcionando.md` | 1.1 | ✅ | Concluído |
 
 ### Fase 3 — Execução ⚪
@@ -65,10 +65,10 @@ versao: "1.1"
 | Fase | Total | Concluídos | Em Andamento | Pendentes |
 |------|-------|------------|--------------|-----------|
 | Descoberta | 2 | 2 | 0 | 0 |
-| Planejamento | 12 | 10 | 1 | 1 |
+| Planejamento | 12 | 11 | 0 | 1 |
 | Execução | 2 | 1 | 0 | 1 |
 | Encerramento | 2 | 0 | 0 | 2 |
-| **Total** | **18** | **13** | **1** | **4** |
+| **Total** | **18** | **14** | **0** | **4** |
 
 ---
 
@@ -95,3 +95,9 @@ versao: "1.1"
 - Comandos /nr, /nn, /ndc, /nd, /np validados em cenários reais
 - 13/18 entregáveis concluídos ou em andamento
 - R03 (risco crítico) mitigado
+
+### v1.2 (2026-12-29)
+- Comando /np validado em cenário real (projeto teste criado e removido)
+- Backlog Épico: Estrutura Projetos marcado como concluído
+- Fase 3 marco "Estrutura 30-Projetos funcionando" marcado como concluído no roadmap
+- 14/18 entregáveis concluídos ou em andamento
