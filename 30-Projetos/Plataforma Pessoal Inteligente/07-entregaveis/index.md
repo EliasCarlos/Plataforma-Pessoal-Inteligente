@@ -6,12 +6,12 @@ type: entregavel
 tags: [projeto, entregavel, index]
 status: ativo
 created: 20250120-1400
-updated: 20261211-0905
+updated: 20261229-0702
 projeto: "Plataforma Pessoal Inteligente"
-fase: execucao
+fase: planejamento
 tipo: documento
 localizacao: "30-Projetos/Plataforma Pessoal Inteligente/07-entregaveis"
-versao: "1.4"
+versao: "1.1"
 ---
 
 # Index de Entregáveis — Plataforma Pessoal Inteligente
@@ -29,11 +29,11 @@ versao: "1.4"
 | Charter do Projeto | documento | `../00-visao.md` | 1.0 | ✅ | Revisado |
 | Matriz de Riscos Inicial | documento | `../03-riscos.md` | 1.0 | ✅ | Revisado |
 
-### Fase 2 — Planejamento ✅
+### Fase 2 — Planejamento 🟡
 
 | Entregável | Tipo | Localização | Versão | Status | Validação |
 |------------|------|-------------|--------|--------|-----------|
-| Roadmap Detalhado | documento | `../01-roadmap.md` | 1.1 | ✅ | Atualizado |
+| Roadmap Detalhado | documento | `../01-roadmap.md` | 1.0 | 🟡 | Em revisão |
 | ADR 001: Vault Obsidian | decisão | `../02-decisoes/ADR 001 - Escolha do Vault Obsidian.md` | 1.0 | ✅ | Aprovado |
 | ADR 002: Estrutura Pastas | decisão | `../02-decisoes/ADR 002 - Estrutura de Pastas Padrao.md` | 1.0 | ✅ | Aprovado |
 | ADR 003: Frontmatter | decisão | `../02-decisoes/ADR 003 - Formato de Frontmatter Obrigatorio.md` | 1.0 | ✅ | Aprovado |
@@ -41,19 +41,15 @@ versao: "1.4"
 | ADR 005: Estrutura Projetos | decisão | `../02-decisoes/ADR 005 - Estrutura de Projetos.md` | 1.0 | ✅ | Aprovado |
 | Templates de Projeto (8) | template | `../../99-Templates/_projeto.md` etc | 1.0 | ✅ | Testados |
 | Backlog Épico: Setup Inicial | backlog | `../04-backlog/Estrutura Base do Vault.md` | 1.0 | ✅ | Concluído |
-| Backlog Épico: Estrutura Projetos | backlog | `../04-backlog/Estrutura de Projetos.md` | 1.1 | ✅ | Concluído (100%) |
-| Backlog Épico: MVP Comandos | backlog | `../04-backlog/MVP - Comandos de Agente Funcionando.md` | 1.1 | 🟡 | 90% (falta T09) |
+| Backlog Épico: Estrutura Projetos | backlog | `../04-backlog/Estrutura de Projetos.md` | 1.0 | 🟡 | Em andamento |
+| Backlog Épico: MVP Comandos | backlog | `../04-backlog/MVP - Comandos de Agente Funcionando.md` | 1.1 | ✅ | Concluído |
 
-### Fase 3 — Execução 🟡
+### Fase 3 — Execução ⚪
 
 | Entregável | Tipo | Localização | Versão | Status | Validação |
 |------------|------|-------------|--------|--------|-----------|
-| Comandos /nr, /nn, /ndc, /nd, /np validados | teste | — | — | ✅ | Testados |
-| Comando /busca validado | teste | — | — | ✅ | Testado |
-| Vault operacional com projeto real | sistema | — | — | ✅ | Projeto teste validado |
-| Retrospectiva Fase 2 | retrospectiva | `../06-retrospectivas/fase-2-planejamento.md` | 1.0 | ✅ | Concluída |
-| Git sync completo (`/sync`) | infra | — | — | ✅ | `95ed311` (commit+push via agente) |
-| Meeting notes reais | meeting | `../05-reunioes/` | — | ⚪ | — |
+| Comandos /nr, /nn, /ndc, /nd, /np validados | teste | — | 1.1 | ✅ | Validado em cenários reais |
+| Vault operacional com projeto real | sistema | — | — | ⚪ | — |
 
 ### Fase 4 — Encerramento ⚪
 
@@ -69,10 +65,10 @@ versao: "1.4"
 | Fase | Total | Concluídos | Em Andamento | Pendentes |
 |------|-------|------------|--------------|-----------|
 | Descoberta | 2 | 2 | 0 | 0 |
-| Planejamento | 12 | 12 | 0 | 0 |
-| Execução | 6 | 6 | 0 | 0 |
+| Planejamento | 12 | 10 | 1 | 1 |
+| Execução | 2 | 1 | 0 | 1 |
 | Encerramento | 2 | 0 | 0 | 2 |
-| **Total** | **22** | **20** | **0** | **2** |
+| **Total** | **18** | **13** | **1** | **4** |
 
 ---
 
@@ -89,32 +85,13 @@ versao: "1.4"
 
 ## 📝 Notas de Versão
 
-### v1.4 (2026-12-11)
-- Git sync completo (`/sync`) — commit + push via agente (SSH config custom)
-- R05 resolvido — nenhum risco crítico restante
-- 20/22 entregáveis concluídos — Fase 3 100%
-- Roadmap, riscos, entregáveis sincronizados: sync completo ✅
-
-### v1.3 (2026-12-11)
-- Sync status esclarecido: commit local ✅ (`1ab50ba`), push remoto ⚪
-- Roadmap, riscos e entregáveis atualizados: Git sync local concluído
-- 20/23 entregáveis concluídos
-- Fase 3: Git sync local ✅, push remoto pendente (terminal do usuário)
-
-### v1.2 (2026-12-10)
-- Retrospectiva Fase 2 concluída (06-retrospectivas/fase-2-planejamento.md)
-- 19/23 entregáveis concluídos
-- Fase 3: Retrospectiva ✅, Git sync (`/sync`) ⚪, Meeting notes ⚪
-- Roadmap atualizado: Retrospectiva ✅, `/sync` pendente
-
-### v1.1 (2026-12-10)
-- Documentação sincronizada com realidade: Fase 2 ✅, Fase 3 🟡
-- 18/23 entregáveis concluídos
-- 6 comandos base + /busca + 9 comandos extras testados
-- Projeto teste "Projeto Teste" validado estrutura completa
-- Backlog "Estrutura de Projetos" 100%, MVP 90%
-
 ### v1.0 (2025-01-20)
 - Index criado com todos entregáveis das Fases 1-2 mapeados
 - 11/18 entregáveis concluídos ou em andamento
 - Fase 2 quase completa — faltam comando `/np` e validação MVP
+
+### v1.1 (2026-12-29)
+- Backlog Épico: MVP Comandos marcado como concluído (validação de todos os comandos)
+- Comandos /nr, /nn, /ndc, /nd, /np validados em cenários reais
+- 13/18 entregáveis concluídos ou em andamento
+- R03 (risco crítico) mitigado

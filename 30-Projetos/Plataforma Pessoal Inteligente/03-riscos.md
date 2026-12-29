@@ -6,7 +6,7 @@ type: risco
 tags: [projeto, risco]
 status: ativo
 created: 20250115-1100
-updated: 20261211-0905
+updated: 20261229-0702
 projeto: "Plataforma Pessoal Inteligente"
 ---
 
@@ -22,8 +22,8 @@ projeto: "Plataforma Pessoal Inteligente"
 |-------------------------|-----------|-----------|----------|-------------|
 | **Quase certo (4)** |  | R02 |  |  |
 | **Provável (3)** |  | R01 |  |  |
-| **Possível (2)** | R04 | R03 |  |  |
-| **Raro (1)** |  |  |  | R05 |
+| **Possível (2)** | R04 |  | R05 |  |
+| **Raro (1)** |  |  |  |  |
 
 ---
 
@@ -33,9 +33,9 @@ projeto: "Plataforma Pessoal Inteligente"
 |----|-------|-------------|---------------|-------|------|--------|-----------|-------------------|
 | R01 | Escopo cresce além do MVP | 3 | 2 | 6 | Elias | 🟡 Mitigando | Backlog priorizado, decisões registradas, revisão semanal | Congelar escopo, mover para v2 |
 | R02 | Tempo disponível limitado | 4 | 2 | 8 | Elias | 🟡 Mitigando | Fases time-boxed (1-2 semanas), MVP bem definido | Reduzir escopo, estender prazo |
-| R03 | Agente não executa comandos como esperado | 2 | 2 | 4 | Elias | 🟢 Resolvido | 6 comandos testados + /busca + 9 extras; AGENTS.md documentado | Fallback: criar notas manualmente |
+| R03 | Agente não executa comandos como esperado | 3 | 3 | 9 | Elias | 🟢 Resolvido | Testes manuais frequentes, exemplos no AGENTS.md | Fallback: criar notas manualmente |
 | R04 | Obsidian muda API/formato | 2 | 2 | 4 | Elias | 🟢 Monitorando | Usar apenas recursos core/stable, evitar plugins experimentais | Migrar para outro formato se necessário |
-| R05 | Perda de dados do vault | 1 | 4 | 4 | Elias | ✅ Resolvido | Git sync completo via `/sync` (commit+push), SSH config custom | Restore do backup mais recente |
+| R05 | Perda de dados do vault | 2 | 4 | 8 | Elias | 🟡 Mitigando | Git sync automático, backup local + nuvem | Restore do backup mais recente |
 
 > **Score** = Probabilidade × Impacto (1–16). ≥9 = Crítico, 6–8 = Alto, 3–5 = Médio, 1–2 = Baixo.
 
@@ -45,9 +45,7 @@ projeto: "Plataforma Pessoal Inteligente"
 
 | ID | Ação | Responsável | Prazo | Status |
 |----|------|-------------|-------|--------|
-| — | **Nenhum risco crítico no momento** | — | — | ✅ Todos resolvidos |
-
-> **Histórico:** R05 (Score 8) resolvido via `/sync` com SSH config custom. R03 (Score 9) rebaixado para Score 4 após validação de 10+ comandos.
+| R03 | Validar todos os comandos /nr, /nn, /ndc, /nd em cenários reais | Elias | 2025-01-22 | ✅ Resolvido |
 
 ---
 
@@ -55,11 +53,9 @@ projeto: "Plataforma Pessoal Inteligente"
 
 | Data | Risco | Mudança | Motivo |
 |------|-------|---------|--------|
-| 2026-12-10 | Criação | Matriz inicial | Kickoff do projeto |
-| 2026-12-10 | Atualização | R03 elevado para crítico | Testes iniciais mostraram gaps |
-| 2026-12-10 | Atualização | R03 rebaixado para resolvido (Score 4) | 10+ comandos validados em cenários reais |
-| 2026-12-10 | Atualização | R05 promovido a crítico | Único risco ≥ 9; Git sync em implementação |
-| 2026-12-10 | Atualização | Retrospectiva Fase 2 concluída | Ações: `/sync`, `/revisao-semanal`, meeting notes ad-hoc |
+| 2025-01-15 | Criação | Matriz inicial | Kickoff do projeto |
+| 2025-01-20 | Atualização | R03 elevado para crítico | Testes iniciais mostraram gaps |
+| 2026-12-29 | Atualização | R03 resolvido | Todos os comandos /nr, /nn, /ndc, /nd, /np validados em cenários reais |
 
 ---
 
