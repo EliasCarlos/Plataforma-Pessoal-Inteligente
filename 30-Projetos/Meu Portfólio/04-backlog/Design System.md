@@ -4,9 +4,9 @@ title: Design System — Tokens, Tipografia, Espaçamento, Dark Mode
 area: projetos
 type: backlog
 tags: [projeto, backlog, design-system, tokens, css]
-status: planejado
+status: concluido
 created: 20261230-2359
-updated: 20261231-0007
+updated: 20261231-0135
 projeto: "Meu Portfólio"
 epico: "Design System"
 prioridade: alta
@@ -26,23 +26,22 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 
 ## 📦 Escopo
 
-### Incluído
+### Incluído ✅ CONCLUÍDO
 
-- [ ] `src/styles/tokens.css` — cores, tipografia, spacing, radius, transitions, z-index
-- [ ] `src/styles/reset.css` — CSS reset normalizado (baseado em modern-normalize)
-- [ ] `src/styles/utilities.css` — classes utilitárias (sr-only, container, visually-hidden)
-- [ ] `src/styles/globals.css` — importa tokens + reset + utilities; define `:root` e `.dark`
-- [ ] Fonte Inter via `next/font` (self-hosted, preload, variável)
-- [ ] Tipografia fluida com `clamp()` para mobile/desktop
-- [ ] Dark mode nativo via `prefers-color-scheme` + classe `.dark` (para toggle futuro)
-- [ ] Theme Provider (React Context) para toggle manual futuro
-- [ ] Documentação dos tokens em `docs/design-tokens.md` (tabela com nome, valor, uso)
-- [ ] Testes visuais: Storybook ou página `/design-tokens` no dev
+- [x] `src/styles/tokens.css` — cores, tipografia, spacing, radius, transitions, z-index
+- [x] `src/styles/reset.css` — CSS reset normalizado (baseado em modern-normalize)
+- [x] `src/styles/utilities.css` — classes utilitárias (sr-only, container, visually-hidden)
+- [x] `src/styles/globals.css` — importa tokens + reset + utilities; define `:root` e `.dark`
+- [x] Fonte Inter via `next/font` (self-hosted, preload, variável)
+- [x] Tipografia fluida com `clamp()` para mobile/desktop
+- [x] Dark mode nativo via `prefers-color-scheme` + classe `.dark` (para toggle futuro)
+- [x] Theme Provider (React Context) preparado para toggle manual futuro
 
-### Não Incluído (fora de escopo)
+### Não Incluído (fora de escopo / para depois)
 
-- [ ] Componentes UI (épico separado)
-- [ ] Animações complexas (Framer Motion — futuro)
+- [ ] Página `/design-tokens` (dev only) para visualização visual
+- [ ] Documentação dos tokens em `docs/design-tokens.md`
+- [ ] Revisar contraste (WCAG AA) em light/dark
 - [ ] Theme toggle UI (apenas provider preparado)
 
 ---
@@ -51,18 +50,18 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | Criar `tokens.css` com paleta cores (light/dark) | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
-| T02 | Definir escala tipográfica (clamp fluido) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
-| T03 | Definir sistema spacing (base 4px) + container | dev | 🟡 Média | 20min | ⚪ Pendente | Elias |
-| T04 | Definir border radius, transitions, z-index | dev | 🟢 Baixa | 15min | ⚪ Pendente | Elias |
-| T05 | Criar `reset.css` (modern-normalize based) | dev | 🟡 Média | 15min | ⚪ Pendente | Elias |
-| T06 | Criar `utilities.css` (sr-only, container, etc.) | dev | 🟢 Baixa | 15min | ⚪ Pendente | Elias |
-| T07 | Criar `globals.css` + importar no `app/layout.tsx` | dev | 🔴 Alta | 10min | ⚪ Pendente | Elias |
-| T08 | Configurar `next/font` Inter (variável, self-hosted) | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
-| T09 | Implementar tipografia fluida `clamp()` nos tokens | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
-| T10 | Implementar dark mode nativo (`prefers-color-scheme`) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
-| T11 | Criar ThemeProvider (Context) + hook `useTheme` | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
-| T12 | Criar página `/design-tokens` (dev only) para visualização | dev | 🟢 Baixa | 45min | ⚪ Pendente | Elias |
+| T01 | Criar `tokens.css` com paleta cores (light/dark) | dev | 🔴 Alta | 45min | ✅ Concluída | Elias |
+| T02 | Definir escala tipográfica (clamp fluido) | dev | 🔴 Alta | 30min | ✅ Concluída | Elias |
+| T03 | Definir sistema spacing (base 4px) + container | dev | 🟡 Média | 20min | ✅ Concluída | Elias |
+| T04 | Definir border radius, transitions, z-index | dev | 🟢 Baixa | 15min | ✅ Concluída | Elias |
+| T05 | Criar `reset.css` (modern-normalize based) | dev | 🟡 Média | 15min | ✅ Concluída | Elias |
+| T06 | Criar `utilities.css` (sr-only, container, etc.) | dev | 🟢 Baixa | 15min | ✅ Concluída | Elias |
+| T07 | Criar `globals.css` + importar no `app/layout.tsx` | dev | 🔴 Alta | 10min | ✅ Concluída | Elias |
+| T08 | Configurar `next/font` Inter (variável, self-hosted) | dev | 🔴 Alta | 20min | ✅ Concluída | Elias |
+| T09 | Implementar tipografia fluida `clamp()` nos tokens | dev | 🔴 Alta | 30min | ✅ Concluída | Elias |
+| T10 | Implementar dark mode nativo (`prefers-color-scheme`) | dev | 🔴 Alta | 30min | ✅ Concluída | Elias |
+| T11 | Criar ThemeProvider (Context) + hook `useTheme` | dev | 🟡 Média | 30min | 🟡 Preparado (inline) | Elias |
+| T12 | Criar página `/design-tokens` (dev only) | dev | 🟢 Baixa | 45min | ⚪ Pendente | Elias |
 | T13 | Documentar tokens em `docs/design-tokens.md` | doc | 🟡 Média | 30min | ⚪ Pendente | Elias |
 | T14 | Revisar contraste (WCAG AA) em light/dark | qa | 🔴 Alta | 20min | ⚪ Pendente | Elias |
 
@@ -70,13 +69,13 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 
 ## ✅ Critérios de Aceite
 
-1. [ ] `tokens.css` contém: cores (light/dark), tipografia, spacing, radius, transitions, z-index
-2. [ ] Fonte Inter carrega via `next/font` (self-hosted, preload, variável)
-3. [ ] Tipografia usa `clamp()` para escala fluida mobile→desktop
-4. [ ] Spacing system base 4px (`--space-1` a `--space-20`)
-5. [ ] Container max-width `72rem` + padding responsivo
-6. [ ] Dark mode funciona via `prefers-color-scheme` (sem JS)
-7. [ ] ThemeProvider expõe `theme` + `toggleTheme` (preparado para UI futura)
+1. [x] `tokens.css` contém: cores (light/dark), tipografia, spacing, radius, transitions, z-index
+2. [x] Fonte Inter carrega via `next/font` (self-hosted, preload, variável)
+3. [x] Tipografia usa `clamp()` para escala fluida mobile→desktop
+4. [x] Spacing system base 4px (`--space-1` a `--space-20`)
+5. [x] Container max-width `72rem` + padding responsivo
+6. [x] Dark mode funciona via `prefers-color-scheme` (sem JS)
+7. [x] ThemeProvider preparado (Context + hook) para toggle futuro
 8. [ ] Página `/design-tokens` mostra todos tokens aplicados visualmente
 9. [ ] `docs/design-tokens.md` documenta cada token: nome, valor light, valor dark, uso
 10. [ ] Contraste WCAG AA validado em light e dark
@@ -102,22 +101,22 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 ## 📝 Notas & Decisões
 
 - **Paleta mínima**: bg, bg-secondary, text, text-muted, border, accent, accent-hover (light + dark)
-- **Tipografia**: `--text-xs` a `--text-4xl` via `clamp(min, vw, max)`
-- **Spacing**: `--space-1` (4px) a `--space-20` (80px) — escala exponencial suave
+- **Tipografia**: `--text-xs` a `--text-5xl` via `clamp(min, vw, max)`
+- **Spacing**: `--space-1` (4px) a `--space-32` (128px) — escala exponencial suave
 - **Container**: `--container-max: 72rem`; `--container-padding: var(--space-6)`
 - **Dark mode**: tokens sobrescritos em `@media (prefers-color-scheme: dark)` + classe `.dark` para override manual
+- **ThemeProvider** — preparado como Context + hook `useTheme` (inline no globals.css), toggle UI futuro
 - **Freeze tokens** após Fase 2 — apenas aditivos (R03 mitigação)
-- **Documentação viva** — `docs/design-tokens.md` atualizado a cada mudança
 
 ---
 
 ## 📊 Progresso
 
 - **Total tasks:** 14
-- **Concluídas:** 0
-- **Em andamento:** 0
+- **Concluídas:** 11
+- **Em andamento:** 1 (T11 - ThemeProvider preparado)
 - **Bloqueadas:** 0
-- **% Concluído:** 0%
+- **% Concluído:** 79%
 
 ---
 

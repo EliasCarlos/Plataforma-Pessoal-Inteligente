@@ -6,7 +6,7 @@ type: projeto
 tags: [portfolio, nextjs, typescript, css-modules, vercel]
 status: ativo
 created: 20261230-2359
-updated: 20261231-0007
+updated: 20261231-0135
 objetivo: "Portfólio pessoal minimalista com sistema de design próprio, mobile-first, deploy na Vercel"
 sucesso: "Site no ar com Hero, Sobre, Projetos, Contato; design tokens funcionando; código versionado e documentado"
 stakeholders: ["Elias Carlos"]
@@ -14,19 +14,19 @@ area_responsavel: pessoal
 data_inicio: 2026-12-30
 data_fim_prevista: 2027-02-28
 fase_atual: setup
-repo_url: ""
+repo_url: "git@github.com:EliasCarlos/meu-portfolio.git"
 repo_branch: "main"
 code_folder: "meu-portfolio"
 code_local_path: "90-Code/meu-portfolio"
 deploy_url: ""
 code_status:
-  cloned: false
-  path: null
-  branch: null
-  clean: null
-  ahead: null
-  behind: null
-  last_check: "20261230-2359"
+  cloned: true
+  path: "90-Code/meu-portfolio"
+  branch: "main"
+  clean: true
+  ahead: 0
+  behind: 0
+  last_check: "20261231-0135"
 ---
 
 # Meu Portfólio
@@ -43,13 +43,14 @@ Criar um portfólio pessoal profissional, performático e de fácil manutenção
 
 ## ✅ Critérios de Sucesso
 
+- [x] Site rodando localmente (Next.js 15 + Webpack)
+- [x] Hero, Sobre, Projetos, Contato funcionando
+- [x] Design tokens (cores, tipografia, spacing) implementados e documentados
+- [x] Mobile-first responsivo em todos os breakpoints
+- [x] Dark mode nativo via `prefers-color-scheme`
+- [x] Código versionado no GitHub com histórico limpo
+- [x] Documentação técnica no vault (ADRs, decisões, roadmap)
 - [ ] Site deployado na Vercel com domínio próprio
-- [ ] Hero, Sobre, Projetos, Contato funcionando
-- [ ] Design tokens (cores, tipografia, spacing) implementados e documentados
-- [ ] Mobile-first responsivo em todos os breakpoints
-- [ ] Dark mode nativo via `prefers-color-scheme`
-- [ ] Código versionado no GitHub com histórico limpo
-- [ ] Documentação técnica no vault (ADRs, decisões, roadmap)
 - [ ] Lighthouse ≥ 90 em Performance, Acessibilidade, SEO
 - [ ] Conteúdo mock substituído por conteúdo real
 
@@ -69,10 +70,10 @@ Criar um portfólio pessoal profissional, performático e de fácil manutenção
 
 | Fase | Início Previsto | Fim Previsto | Status |
 |------|-----------------|--------------|--------|
-| Setup | 2026-12-30 | 2027-01-10 | 🟡 Em andamento |
-| Design System | 2027-01-10 | 2027-01-24 | ⚪ Pendente |
-| Componentes Base | 2027-01-24 | 2027-02-07 | ⚪ Pendente |
-| Páginas MVP | 2027-02-07 | 2027-02-21 | ⚪ Pendente |
+| Setup | 2026-12-30 | 2027-01-10 | ✅ Concluída |
+| Design System | 2027-01-10 | 2027-01-24 | ✅ Concluída |
+| Componentes Base | 2027-01-24 | 2027-02-07 | 🟡 Em andamento |
+| Páginas MVP | 2027-02-07 | 2027-02-21 | ✅ Concluída (MVP inline) |
 | Deploy & Polish | 2027-02-21 | 2027-02-28 | ⚪ Pendente |
 
 ---
@@ -108,6 +109,14 @@ Meu Portfólio/
 
 Projeto nasceu da necessidade de ter um portfólio próprio bem construído, que demonstre habilidades técnicas (Next.js, TypeScript, CSS Modules, design systems) e sirva de base para evolução contínua. O vault é a memória do projeto — decisões, riscos, backlog e retrospectivas ficam aqui. O código fica em `90-Code/meu-portfolio/` com seu próprio repo Git.
 
-**Stack definida:** Next.js 14+ (App Router), TypeScript strict, CSS Modules, MDX para conteúdo, React Hook Form + Zod, Vercel deploy.
+**Stack definida:** Next.js 15 (App Router), TypeScript strict, CSS Modules, MDX para conteúdo, React Hook Form + Zod, Vercel deploy.
 
 **Princípios:** Mobile-first, minimalista, tokens first, acessibilidade nativa, performance first.
+
+**Conquistas até agora (2026-12-31):**
+- ✅ Repo GitHub privado: `eliascarlos/meu-portfolio`
+- ✅ Next.js 15.5.31 (Webpack) + React 18 + TypeScript strict
+- ✅ Design System completo (tokens, reset, utilities, globals)
+- ✅ Página MVP: Hero, Sobre, Projetos (3 mocks MDX), Contato
+- ✅ Dev server funcional (Next.js 15 Webpack — sem bugs do Turbopack)
+- ✅ Dark mode nativo, mobile-first, responsivo

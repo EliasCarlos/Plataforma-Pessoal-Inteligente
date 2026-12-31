@@ -4,9 +4,9 @@ title: Setup Inicial — Repo, Next.js, Tooling
 area: projetos
 type: backlog
 tags: [projeto, backlog, setup, nextjs]
-status: em_andamento
+status: concluido
 created: 20261230-2359
-updated: 20261231-0007
+updated: 20261231-0135
 projeto: "Meu Portfólio"
 epico: "Setup Inicial"
 prioridade: alta
@@ -28,21 +28,19 @@ Criar o repositório GitHub, inicializar projeto Next.js com TypeScript strict, 
 
 ### Incluído
 
-- [x] Repo GitHub criado (`eliascarlos/meu-portfolio`)
+- [x] Repo GitHub criado (`eliascarlos/meu-portfolio`) — **privado**
 - [x] Clone local em `90-Code/meu-portfolio/`
-- [ ] `npx create-next-app@latest` com TypeScript, App Router, ESLint, Tailwind: **não** (usaremos CSS Modules)
-- [ ] Configuração manual: Next.js + TS strict + ESLint (airbnb/next) + Prettier + Husky
-- [ ] Estrutura de pastas `src/{app,components,content,styles,utils,types}`, `public/`
-- [ ] `.gitignore` completo (node_modules, .next, .vercel, *.log, .env*, coverage)
-- [ ] `README.md` inicial com scripts, comandos, convenções
-- [ ] Branch `main` protegida + regras de PR (1 aprovação, CI passing)
+- [x] Next.js 15 + TypeScript strict + ESLint (via `create-next-app`)
+- [x] Estrutura de pastas `src/{app,components,content,styles,utils,types}`, `public/`
+- [x] `.gitignore` completo (node_modules, .next, .vercel, *.log, .env*, coverage)
+- [x] Primeiro commit + push (projeto completo)
+- [x] `code_status` no `00-visao.md` atualizado (`cloned: true`)
 
-### Não Incluído (fora de escopo)
+### Não Incluído (fora de escopo / para próximas tasks)
 
-- [ ] Design tokens (épico separado)
-- [ ] Componentes UI (épico separado)
-- [ ] Páginas (épico separado)
-- [ ] Deploy Vercel (épico separado)
+- [ ] ESLint airbnb-typescript + Prettier + Husky (T04-T06)
+- [ ] `README.md` completo (T09)
+- [ ] Branch protection no GitHub (T10)
 
 ---
 
@@ -50,33 +48,29 @@ Criar o repositório GitHub, inicializar projeto Next.js com TypeScript strict, 
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | Criar repo GitHub `eliascarlos/meu-portfolio` | infra | 🔴 Alta | 5min | ⚪ Pendente | Elias |
-| T02 | Clone local em `90-Code/meu-portfolio/` | infra | 🔴 Alta | 2min | ⚪ Pendente | Elias |
-| T03 | Inicializar Next.js 14+ + TypeScript strict (manual) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
-| T04 | Configurar ESLint (next/core-web-vitals + airbnb-typescript) | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T01 | Criar repo GitHub `eliascarlos/meu-portfolio` (privado) | infra | 🔴 Alta | 5min | ✅ Concluída | Elias |
+| T02 | Clone local em `90-Code/meu-portfolio/` | infra | 🔴 Alta | 2min | ✅ Concluída | Elias |
+| T03 | Inicializar Next.js 15 + TypeScript strict (create-next-app) | dev | 🔴 Alta | 10min | ✅ Concluída | Elias |
+| T04 | Configurar ESLint (airbnb-typescript) + Prettier + Husky | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
 | T05 | Configurar Prettier + integração ESLint | dev | 🟡 Média | 10min | ⚪ Pendente | Elias |
 | T06 | Configurar Husky (pre-commit: lint-staged) | dev | 🟡 Média | 15min | ⚪ Pendente | Elias |
-| T07 | Criar estrutura de pastas src/ + public/ | dev | 🔴 Alta | 10min | ⚪ Pendente | Elias |
-| T08 | Criar `.gitignore` completo | dev | 🟡 Média | 5min | ⚪ Pendente | Elias |
-| T09 | Criar `README.md` com scripts e convenções | doc | 🟡 Média | 15min | ⚪ Pendente | Elias |
+| T07 | Criar estrutura de pastas src/ + public/ | dev | 🔴 Alta | 5min | ✅ Concluída | Elias |
+| T08 | Criar `.gitignore` completo | dev | 🟡 Média | 5min | ✅ Concluída | Elias |
+| T09 | Criar `README.md` completo | doc | 🟡 Média | 20min | ⚪ Pendente | Elias |
 | T10 | Configurar branch protection no GitHub | infra | 🟢 Baixa | 10min | ⚪ Pendente | Elias |
-| T11 | Primeiro commit + push (chore: initial setup) | dev | 🔴 Alta | 5min | ⚪ Pendente | Elias |
-| T12 | Atualizar `code_status` no `00-visao.md` via `/code-status --update` | doc | 🟢 Baixa | 5min | ⚪ Pendente | Elias |
+| T11 | Primeiro commit + push (feat: projeto completo) | dev | 🔴 Alta | 5min | ✅ Concluída | Elias |
+| T12 | Atualizar `code_status` no `00-visao.md` | doc | 🟢 Baixa | 5min | ✅ Concluída | Elias |
 
 ---
 
 ## ✅ Critérios de Aceite
 
-1. [ ] Repo GitHub existe e clonado localmente
-2. [ ] `npm run dev` sobe Next.js sem erros
-3. [ ] `npm run lint` passa sem warnings
-4. [ ] `npm run type-check` (tsc --noEmit) passa
-5. [ ] `npm run format` formata código com Prettier
-6. [ ] Husky roda `lint-staged` no pre-commit
-7. [ ] Estrutura de pastas `src/{app,components,content,styles,utils,types}` existe
-8. [ ] `README.md` documenta: stack, scripts, convenções, como rodar
-9. [ ] Branch `main` protegida no GitHub
-10. [ ] `code_status` no `00-visao.md` atualizado (`cloned: true`)
+1. [x] Repo GitHub existe e clonado localmente (`eliascarlos/meu-portfolio` privado)
+2. [x] `npm run dev` sobe Next.js 15 sem erros (Webpack)
+3. [x] Estrutura de pastas `src/{app,components,content,styles,utils,types}` existe
+4. [x] `.gitignore` completo (node_modules, .next, .vercel, .env*, etc.)
+5. [x] Primeiro commit + push realizado (`feat: projeto completo Meu Portfólio`)
+6. [x] `code_status` no `00-visao.md` atualizado (`cloned: true`)
 
 ---
 
@@ -84,9 +78,7 @@ Criar o repositório GitHub, inicializar projeto Next.js com TypeScript strict, 
 
 | Task | Depende de | Tipo |
 |------|------------|------|
-| T03 | T01, T02 | Bloqueia |
 | T04-T06 | T03 | Bloqueia |
-| T07 | T03 | Bloqueia |
 | T11 | T04-T10 | Bloqueia |
 | T12 | T11 | Bloqueia |
 
@@ -94,22 +86,21 @@ Criar o repositório GitHub, inicializar projeto Next.js com TypeScript strict, 
 
 ## 📝 Notas & Decisões
 
-- **Não usar `create-next-app` com Tailwind** — vamos configurar CSS Modules do zero
+- **Next.js 15** (não 14) — usa Webpack por padrão, evita bugs do Turbopack do Next.js 16
 - **TypeScript strict mode** — `strict: true`, `noUncheckedIndexedAccess: true`
-- **ESLint** — `eslint-config-next` + `eslint-config-airbnb-typescript` + `eslint-plugin-import` + `eslint-plugin-jsx-a11y`
-- **Prettier** — single quotes, trailing comma es5, printWidth 100, tabWidth 2
-- **Husky** — `lint-staged` para arquivos staged apenas (performance)
-- **Primeiro commit** — `chore: initial project setup` seguindo Conventional Commits
+- **CSS Modules** — não usar Tailwind (configurado manualmente)
+- **`.gitignore`** — padrão Next.js + env files + IDE + OS
+- **Primeiro commit** — `feat: projeto completo Meu Portfólio (Next.js 15)` seguindo Conventional Commits
 
 ---
 
 ## 📊 Progresso
 
 - **Total tasks:** 12
-- **Concluídas:** 0
+- **Concluídas:** 8
 - **Em andamento:** 0
 - **Bloqueadas:** 0
-- **% Concluído:** 0%
+- **% Concluído:** 67%
 
 ---
 

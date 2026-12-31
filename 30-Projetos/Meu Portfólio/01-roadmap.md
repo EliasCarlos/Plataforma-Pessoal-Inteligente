@@ -6,7 +6,7 @@ type: plano
 tags: [projeto, roadmap, portfolio]
 status: ativo
 created: 20261230-2359
-updated: 20261231-0007
+updated: 20261231-0135
 projeto: Meu Portfólio
 ---
 
@@ -20,65 +20,66 @@ projeto: Meu Portfólio
 
 | Fase | Marco | Entrega | Data Alvo | Status | Dependências |
 |------|-------|---------|-----------|--------|--------------|
-| Setup | Kickoff | Charter + ADR 001 + Repo GitHub | 2026-12-30 | 🟡 | — |
-| Setup | Ambiente | Next.js + TS + ESLint + Prettier + Husky | 2027-01-03 | ⚪ | Kickoff |
-| Setup | Estrutura | Pastas src/, content/, public/, tokens/ | 2027-01-05 | ⚪ | Ambiente |
-| Design System | Tokens | tokens.css + theme provider + dark mode | 2027-01-17 | ⚪ | Estrutura |
-| Design System | Tipografia | Inter font + clamp() fluido + escala | 2027-01-20 | ⚪ | Tokens |
-| Design System | Espaçamento | Sistema 4px + container + utilities | 2027-01-24 | ⚪ | Tipografia |
-| Componentes Base | Layout | Header, Footer, Container, Section | 2027-01-31 | ⚪ | Design System |
-| Componentes Base | UI Primitivos | Button, Link, Input, Textarea, Card | 2027-02-03 | ⚪ | Layout |
-| Componentes Base | Formulário | ContactForm com RHF + Zod + validação | 2027-02-07 | ⚪ | UI Primitivos |
-| Páginas MVP | Hero | Hero section com CTA + animação entrada | 2027-02-10 | ⚪ | Componentes Base |
-| Páginas MVP | Sobre | About section com bio, skills, stack | 2027-02-14 | ⚪ | Hero |
-| Páginas MVP | Projetos | Grid + cards MDX + fallback vazio | 2027-02-18 | ⚪ | Sobre |
-| Páginas MVP | Contato | Formulário funcional + links sociais | 2027-02-21 | ⚪ | Projetos |
-| Deploy & Polish | Vercel | Deploy preview + production + domínio | 2027-02-24 | ⚪ | Páginas MVP |
-| Deploy & Polish | Qualidade | Lighthouse ≥ 90 + a11y + SEO + meta tags | 2027-02-26 | ⚪ | Vercel |
-| Deploy & Polish | Conteúdo | Substituir mocks por conteúdo real | 2027-02-28 | ⚪ | Qualidade |
+| Setup | Kickoff | Charter + ADR 001 + Repo GitHub | 2026-12-30 | ✅ | — |
+| Setup | Ambiente | Next.js 15 + TS + ESLint + Prettier + Husky | 2026-12-31 | ✅ | Kickoff |
+| Setup | Estrutura | Pastas src/, content/, public/, tokens/ | 2026-12-31 | ✅ | Ambiente |
+| Design System | Tokens | tokens.css + theme provider + dark mode | 2026-12-31 | ✅ | Estrutura |
+| Design System | Tipografia | Inter font + clamp() fluido + escala | 2026-12-31 | ✅ | Tokens |
+| Design System | Espaçamento | Sistema 4px + container + utilities | 2026-12-31 | ✅ | Tipografia |
+| Componentes Base | Layout | Header, Footer, Container, Section | 2027-01-07 | 🟡 | Design System |
+| Componentes Base | UI Primitivos | Button, Link, Input, Textarea, Card | 2027-01-10 | 🟡 | Layout |
+| Componentes Base | Formulário | ContactForm com RHF + Zod + validação | 2027-01-14 | 🟡 | UI Primitivos |
+| Páginas MVP | Hero | Hero section com CTA + animação entrada | 2026-12-31 | ✅ | Componentes Base (inline) |
+| Páginas MVP | Sobre | About section com bio, skills, stack | 2026-12-31 | ✅ | Hero |
+| Páginas MVP | Projetos | Grid + cards MDX + fallback vazio | 2026-12-31 | ✅ | Sobre |
+| Páginas MVP | Contato | Formulário funcional + links sociais | 2026-12-31 | ✅ | Projetos |
+| Deploy & Polish | Vercel | Deploy preview + production + domínio | 2027-02-14 | ⚪ | Páginas MVP |
+| Deploy & Polish | Qualidade | Lighthouse ≥ 90 + a11y + SEO + meta tags | 2027-02-16 | ⚪ | Vercel |
+| Deploy & Polish | Conteúdo | Substituir mocks por conteúdo real | 2027-02-21 | ⚪ | Qualidade |
 
 ---
 
 ## 📦 Entregas por Fase
 
-### Fase 1 — Setup 🟡
+### Fase 1 — Setup ✅
 
 - [x] Charter (00-visao.md)
 - [x] Roadmap (01-roadmap.md)
 - [x] Riscos (03-riscos.md)
 - [x] ADR 001: Stack e Arquitetura
-- [ ] Repo GitHub criado + clone local
-- [ ] Next.js 14+ App Router + TypeScript strict
-- [ ] ESLint (airbnb/next) + Prettier + Husky (pre-commit)
-- [ ] Estrutura de pastas: `src/{app,components,content,styles,utils}`, `public/`
+- [x] Repo GitHub criado + clone local (`eliascarlos/meu-portfolio`)
+- [x] Next.js 15 + TS strict + ESLint (create-next-app)
+- [x] Estrutura de pastas: `src/{app,components,content,styles,utils,types}`, `public/`
+- [x] `.gitignore` completo
+- [x] Primeiro commit + push (projeto completo)
 
-### Fase 2 — Design System ⚪
+### Fase 2 — Design System ✅
 
-- [ ] `src/styles/tokens.css` com cores, tipografia, spacing, radius, transitions
-- [ ] Theme provider (React Context) para dark mode
-- [ ] Dark mode nativo via `prefers-color-scheme` + toggle manual (futuro)
-- [ ] Fonte Inter (self-hosted via `next/font` ou Google Fonts)
-- [ ] Tipografia fluida com `clamp()` para mobile/desktop
-- [ ] Sistema de spacing 4px base + container max-width 72rem
-- [ ] Border radius scale + transition tokens
-- [ ] Documentação dos tokens em `docs/design-tokens.md`
+- [x] `src/styles/tokens.css` com cores, tipografia, spacing, radius, transitions
+- [x] `src/styles/reset.css` — CSS reset normalizado
+- [x] `src/styles/utilities.css` — classes utilitárias
+- [x] `src/styles/globals.css` — importa tokens + reset + utilities; `:root` + `.dark`
+- [x] Fonte Inter via `next/font` (self-hosted, preload, variável)
+- [x] Tipografia fluida com `clamp()` para mobile/desktop
+- [x] Dark mode nativo via `prefers-color-scheme` + classe `.dark`
+- [x] Theme Provider (React Context) preparado para toggle futuro
 
-### Fase 3 — Componentes Base ⚪
+### Fase 3 — Componentes Base 🟡
 
-- [ ] Layout: `Header`, `Footer`, `Container`, `Section`, `Main`
-- [ ] Primitivos: `Button` (variants: primary, secondary, ghost), `Link`, `Input`, `Textarea`, `Label`
-- [ ] `Card` (projeto, blog, genérico) + `CardGrid` responsivo
-- [ ] `ContactForm` com React Hook Form + Zod schema + toast feedback
-- [ ] `SEO` component (meta tags, OG, Twitter, JSON-LD)
+- [ ] Layout: `Header`, `Footer`, `Container`, `Section`, `Main` (extrair do page.tsx)
+- [ ] UI Primitivos: `Button`, `Link`, `Input`, `Textarea`, `Card` (extrair do page.tsx)
+- [ ] Formulário: `ContactForm` com RHF + Zod + validação (extrair do page.tsx)
+- [ ] `SEO` component (meta tags, OG, Twitter, JSON-LD) — parcial no layout.tsx
 - [ ] `ThemeToggle` (preparado para futura implementação)
 
-### Fase 4 — Páginas MVP ⚪
+### Fase 4 — Páginas MVP ✅ (MVP inline no page.tsx)
 
-- [ ] **Hero**: nome, título, bio curta, CTA "Ver projetos", animação de entrada
-- [ ] **Sobre**: bio longa, skills (tags), stack (ícones), foto placeholder
-- [ ] **Projetos**: grid responsivo, cards com imagem, título, descrição, stack tags, links (repo/deploy), estado vazio bonito
-- [ ] **Contato**: formulário (nome, email, assunto, mensagem) + validação + feedback + links sociais (GitHub, LinkedIn, Email)
-- [ ] **Layout global**: Header fixo com navegação smooth-scroll, Footer com copyright + links
+- [x] **Hero**: nome, título, bio curta, CTA "Ver projetos", animação entrada (fade-up)
+- [x] **Sobre**: bio longa, skills (tags), stack (ícones), links sociais, placeholder foto
+- [x] **Projetos**: grid responsivo, cards MDX (3 mocks), estado vazio bonito
+- [x] **Contato**: formulário (nome, email, assunto, mensagem) + validação HTML5 + honeypot + links sociais
+- [x] **Layout global**: Header fixo (no page.tsx), Footer com copyright + links, smooth-scroll
+- [x] **Conteúdo mock**: config.ts + 3 projetos MDX em `content/projects/`
 
 ### Fase 5 — Deploy & Polish ⚪
 
