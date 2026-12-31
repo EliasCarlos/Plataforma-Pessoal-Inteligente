@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, paginas, mvp, nextjs]
 status: planejado
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 projeto: "Meu Portfólio"
 epico: "Páginas MVP"
 prioridade: alta
@@ -50,20 +50,20 @@ Implementar as 4 páginas/seções do MVP (single-page com anchor links): Hero, 
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | `app/layout.tsx` root: providers, Header, Main, Footer, SEO defaults | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T02 | `app/page.tsx` home: composição Hero + Sobre + Projetos + Contato | dev | 🔴 Alta | 20min | ⚪ Pendente | Michel |
-| T03 | `content/config.ts` — site config (nome, title, bio, links sociais, skills) | dev | 🔴 Alta | 20min | ⚪ Pendente | Michel |
-| T04 | `content/projects/` — 3-4 arquivos `.mdx` mock (placeholder) | dev | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T05 | `src/utils/mdx.ts` — compilação MDX + frontmatter tipado | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T06 | **Hero section**: nome, título, bio curta, CTA, animação entrada | dev | 🔴 Alta | 60min | ⚪ Pendente | Michel |
-| T07 | **Sobre section**: bio longa, skills tags, stack ícones, foto placeholder | dev | 🔴 Alta | 60min | ⚪ Pendente | Michel |
-| T08 | **Projetos section**: grid + cards MDX + estado vazio | dev | 🔴 Alta | 60min | ⚪ Pendente | Michel |
-| T09 | **Contato section**: ContactForm integrado + links sociais + back to top | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T10 | Smooth-scroll CSS + offset para Header fixo | dev | 🟡 Média | 15min | ⚪ Pendente | Michel |
-| T11 | Meta tags dinâmicas por seção (Open Graph, Twitter) | dev | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T12 | Testes responsivos: 375, 768, 1024, 1440px (devtools + real device) | qa | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T13 | Lighthouse local: Performance, A11y, SEO, Best Practices ≥ 90 | qa | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T14 | Substituir mocks por conteúdo real (quando disponível) | doc | 🟢 Baixa | contínuo | ⚪ Pendente | Michel |
+| T01 | `app/layout.tsx` root: providers, Header, Main, Footer, SEO defaults | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T02 | `app/page.tsx` home: composição Hero + Sobre + Projetos + Contato | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T03 | `content/config.ts` — site config (nome, title, bio, links sociais, skills) | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T04 | `content/projects/` — 3-4 arquivos `.mdx` mock (placeholder) | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T05 | `src/utils/mdx.ts` — compilação MDX + frontmatter tipado | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T06 | **Hero section**: nome, título, bio curta, CTA, animação entrada | dev | 🔴 Alta | 60min | ⚪ Pendente | Elias |
+| T07 | **Sobre section**: bio longa, skills tags, stack ícones, foto placeholder | dev | 🔴 Alta | 60min | ⚪ Pendente | Elias |
+| T08 | **Projetos section**: grid + cards MDX + estado vazio | dev | 🔴 Alta | 60min | ⚪ Pendente | Elias |
+| T09 | **Contato section**: ContactForm integrado + links sociais + back to top | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T10 | Smooth-scroll CSS + offset para Header fixo | dev | 🟡 Média | 15min | ⚪ Pendente | Elias |
+| T11 | Meta tags dinâmicas por seção (Open Graph, Twitter) | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T12 | Testes responsivos: 375, 768, 1024, 1440px (devtools + real device) | qa | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T13 | Lighthouse local: Performance, A11y, SEO, Best Practices ≥ 90 | qa | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T14 | Substituir mocks por conteúdo real (quando disponível) | doc | 🟢 Baixa | contínuo | ⚪ Pendente | Elias |
 
 ---
 

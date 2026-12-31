@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, componentes, ui, react]
 status: planejado
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 projeto: "Meu Portfólio"
 epico: "Componentes Base"
 prioridade: alta
@@ -47,25 +47,25 @@ Construir a biblioteca de componentes reutilizáveis: layout (Header, Footer, Co
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | `Container` component (max-width + padding responsivo) | dev | 🔴 Alta | 15min | ⚪ Pendente | Michel |
-| T02 | `Section` component (semântica + spacing tokens) | dev | 🔴 Alta | 15min | ⚪ Pendente | Michel |
-| T03 | `Header` fixo + nav links smooth-scroll + logo | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T04 | `Footer` (copyright + links sociais + back to top) | dev | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T05 | `Main` wrapper (layout principal) | dev | 🟢 Baixa | 10min | ⚪ Pendente | Michel |
-| T06 | `Button` (primary, secondary, ghost, sizes, loading state) | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T07 | `Link` component (estilizado, focus-visible, underline hover) | dev | 🟡 Média | 20min | ⚪ Pendente | Michel |
-| T08 | `Input` + `Label` + `Textarea` (CSS Modules + tokens) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T09 | `Card` genérico + `ProjectCard` + `CardGrid` responsivo | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T10 | `FormField` wrapper (label + input + error message + hint) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T11 | Zod schema: `contactSchema` (nome, email, assunto, mensagem) | dev | 🔴 Alta | 20min | ⚪ Pendente | Michel |
-| T12 | `ContactForm` com RHF + Zod + validação + submit handler | dev | 🔴 Alta | 60min | ⚪ Pendente | Michel |
-| T13 | Toast/feedback (sucesso, erro, loading) — CSS only | dev | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T14 | Honeypot anti-spam no formulário | dev | 🟢 Baixa | 15min | ⚪ Pendente | Michel |
-| T15 | `SEO` component (title, description, OG, Twitter, JSON-LD) | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T16 | `sitemap.ts` dinâmico (Next.js metadata API) | dev | 🟡 Média | 20min | ⚪ Pendente | Michel |
-| T17 | `robots.txt` (next.js metadata API) | dev | 🟢 Baixa | 10min | ⚪ Pendente | Michel |
-| T18 | `ThemeToggle` component (hidden, preparado para futuro) | dev | 🟢 Baixa | 20min | ⚪ Pendente | Michel |
-| T19 | Auditoria a11y: focus-visible, ARIA, semântica, contraste | qa | 🔴 Alta | 30min | ⚪ Pendente | Michel |
+| T01 | `Container` component (max-width + padding responsivo) | dev | 🔴 Alta | 15min | ⚪ Pendente | Elias |
+| T02 | `Section` component (semântica + spacing tokens) | dev | 🔴 Alta | 15min | ⚪ Pendente | Elias |
+| T03 | `Header` fixo + nav links smooth-scroll + logo | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T04 | `Footer` (copyright + links sociais + back to top) | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T05 | `Main` wrapper (layout principal) | dev | 🟢 Baixa | 10min | ⚪ Pendente | Elias |
+| T06 | `Button` (primary, secondary, ghost, sizes, loading state) | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T07 | `Link` component (estilizado, focus-visible, underline hover) | dev | 🟡 Média | 20min | ⚪ Pendente | Elias |
+| T08 | `Input` + `Label` + `Textarea` (CSS Modules + tokens) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T09 | `Card` genérico + `ProjectCard` + `CardGrid` responsivo | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T10 | `FormField` wrapper (label + input + error message + hint) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T11 | Zod schema: `contactSchema` (nome, email, assunto, mensagem) | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T12 | `ContactForm` com RHF + Zod + validação + submit handler | dev | 🔴 Alta | 60min | ⚪ Pendente | Elias |
+| T13 | Toast/feedback (sucesso, erro, loading) — CSS only | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T14 | Honeypot anti-spam no formulário | dev | 🟢 Baixa | 15min | ⚪ Pendente | Elias |
+| T15 | `SEO` component (title, description, OG, Twitter, JSON-LD) | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T16 | `sitemap.ts` dinâmico (Next.js metadata API) | dev | 🟡 Média | 20min | ⚪ Pendente | Elias |
+| T17 | `robots.txt` (next.js metadata API) | dev | 🟢 Baixa | 10min | ⚪ Pendente | Elias |
+| T18 | `ThemeToggle` component (hidden, preparado para futuro) | dev | 🟢 Baixa | 20min | ⚪ Pendente | Elias |
+| T19 | Auditoria a11y: focus-visible, ARIA, semântica, contraste | qa | 🔴 Alta | 30min | ⚪ Pendente | Elias |
 
 ---
 

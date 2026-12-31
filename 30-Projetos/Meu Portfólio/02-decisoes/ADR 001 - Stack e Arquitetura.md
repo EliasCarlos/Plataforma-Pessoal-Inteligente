@@ -128,5 +128,5 @@ Precisamos definir a stack tecnológica e decisões arquiteturais fundamentais p
 ## Metadados
 
 - **Projeto:** [[../00-visao.md]]
-- **Autor:** Michel Fiquene
+- **Autor:** Elias Carlos
 - **Relacionadas:** ADR 002 (Design Tokens), ADR 003 (Estratégia de Conteúdo MDX), ADR 004 (Formulários e Validação)

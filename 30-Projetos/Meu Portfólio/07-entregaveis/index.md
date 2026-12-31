@@ -5,13 +5,13 @@ area: projetos
 type: entregavel
 tags: [projeto, entregavel, index, portfolio]
 status: ativo
-created: 2061230-2359
-updated: 20261230-2359
+created: 20261230-2359
+updated: 20261231-0007
 projeto: "Meu Portfólio"
 fase: setup
 tipo: documento
 localizacao: "30-Projetos/Meu Portfólio/07-entregaveis"
-versao: "1.0"
+versao: "1.1"
 ---
 
 # Index de Entregáveis — Meu Portfólio
@@ -122,3 +122,9 @@ versao: "1.0"
 - Fase 1 (Setup) iniciada — charter, roadmap, riscos, ADR 001 concluídos
 - 5 backlog épicos criados
 - Projeto pronto para iniciar desenvolvimento
+
+### v1.1 (2026-12-31)
+- Correção de identidade: Michel Fiquene → Elias Carlos em todos os arquivos
+- Atualização de timestamps (updated: 20261231-0007)
+- Repo GitHub: `eliascarlos/meu-portfolio`
+- Domínio sugerido: `eliascarlos.dev`

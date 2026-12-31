@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, setup, nextjs]
 status: em_andamento
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 projeto: "Meu Portfólio"
 epico: "Setup Inicial"
 prioridade: alta
@@ -28,7 +28,7 @@ Criar o repositório GitHub, inicializar projeto Next.js com TypeScript strict, 
 
 ### Incluído
 
-- [x] Repo GitHub criado (`michelfiquene/meu-portfolio`)
+- [x] Repo GitHub criado (`eliascarlos/meu-portfolio`)
 - [x] Clone local em `90-Code/meu-portfolio/`
 - [ ] `npx create-next-app@latest` com TypeScript, App Router, ESLint, Tailwind: **não** (usaremos CSS Modules)
 - [ ] Configuração manual: Next.js + TS strict + ESLint (airbnb/next) + Prettier + Husky
@@ -50,18 +50,18 @@ Criar o repositório GitHub, inicializar projeto Next.js com TypeScript strict, 
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | Criar repo GitHub `michelfiquene/meu-portfolio` | infra | 🔴 Alta | 5min | ⚪ Pendente | Michel |
-| T02 | Clone local em `90-Code/meu-portfolio/` | infra | 🔴 Alta | 2min | ⚪ Pendente | Michel |
-| T03 | Inicializar Next.js 14+ + TypeScript strict (manual) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T04 | Configurar ESLint (next/core-web-vitals + airbnb-typescript) | dev | 🔴 Alta | 20min | ⚪ Pendente | Michel |
-| T05 | Configurar Prettier + integração ESLint | dev | 🟡 Média | 10min | ⚪ Pendente | Michel |
-| T06 | Configurar Husky (pre-commit: lint-staged) | dev | 🟡 Média | 15min | ⚪ Pendente | Michel |
-| T07 | Criar estrutura de pastas src/ + public/ | dev | 🔴 Alta | 10min | ⚪ Pendente | Michel |
-| T08 | Criar `.gitignore` completo | dev | 🟡 Média | 5min | ⚪ Pendente | Michel |
-| T09 | Criar `README.md` com scripts e convenções | doc | 🟡 Média | 15min | ⚪ Pendente | Michel |
-| T10 | Configurar branch protection no GitHub | infra | 🟢 Baixa | 10min | ⚪ Pendente | Michel |
-| T11 | Primeiro commit + push (chore: initial setup) | dev | 🔴 Alta | 5min | ⚪ Pendente | Michel |
-| T12 | Atualizar `code_status` no `00-visao.md` via `/code-status --update` | doc | 🟢 Baixa | 5min | ⚪ Pendente | Michel |
+| T01 | Criar repo GitHub `eliascarlos/meu-portfolio` | infra | 🔴 Alta | 5min | ⚪ Pendente | Elias |
+| T02 | Clone local em `90-Code/meu-portfolio/` | infra | 🔴 Alta | 2min | ⚪ Pendente | Elias |
+| T03 | Inicializar Next.js 14+ + TypeScript strict (manual) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T04 | Configurar ESLint (next/core-web-vitals + airbnb-typescript) | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T05 | Configurar Prettier + integração ESLint | dev | 🟡 Média | 10min | ⚪ Pendente | Elias |
+| T06 | Configurar Husky (pre-commit: lint-staged) | dev | 🟡 Média | 15min | ⚪ Pendente | Elias |
+| T07 | Criar estrutura de pastas src/ + public/ | dev | 🔴 Alta | 10min | ⚪ Pendente | Elias |
+| T08 | Criar `.gitignore` completo | dev | 🟡 Média | 5min | ⚪ Pendente | Elias |
+| T09 | Criar `README.md` com scripts e convenções | doc | 🟡 Média | 15min | ⚪ Pendente | Elias |
+| T10 | Configurar branch protection no GitHub | infra | 🟢 Baixa | 10min | ⚪ Pendente | Elias |
+| T11 | Primeiro commit + push (chore: initial setup) | dev | 🔴 Alta | 5min | ⚪ Pendente | Elias |
+| T12 | Atualizar `code_status` no `00-visao.md` via `/code-status --update` | doc | 🟢 Baixa | 5min | ⚪ Pendente | Elias |
 
 ---
 

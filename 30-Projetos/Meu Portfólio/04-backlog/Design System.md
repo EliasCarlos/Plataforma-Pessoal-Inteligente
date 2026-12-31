@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, design-system, tokens, css]
 status: planejado
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 projeto: "Meu Portfólio"
 epico: "Design System"
 prioridade: alta
@@ -51,20 +51,20 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | Criar `tokens.css` com paleta cores (light/dark) | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T02 | Definir escala tipográfica (clamp fluido) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T03 | Definir sistema spacing (base 4px) + container | dev | 🟡 Média | 20min | ⚪ Pendente | Michel |
-| T04 | Definir border radius, transitions, z-index | dev | 🟢 Baixa | 15min | ⚪ Pendente | Michel |
-| T05 | Criar `reset.css` (modern-normalize based) | dev | 🟡 Média | 15min | ⚪ Pendente | Michel |
-| T06 | Criar `utilities.css` (sr-only, container, etc.) | dev | 🟢 Baixa | 15min | ⚪ Pendente | Michel |
-| T07 | Criar `globals.css` + importar no `app/layout.tsx` | dev | 🔴 Alta | 10min | ⚪ Pendente | Michel |
-| T08 | Configurar `next/font` Inter (variável, self-hosted) | dev | 🔴 Alta | 20min | ⚪ Pendente | Michel |
-| T09 | Implementar tipografia fluida `clamp()` nos tokens | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T10 | Implementar dark mode nativo (`prefers-color-scheme`) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T11 | Criar ThemeProvider (Context) + hook `useTheme` | dev | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T12 | Criar página `/design-tokens` (dev only) para visualização | dev | 🟢 Baixa | 45min | ⚪ Pendente | Michel |
-| T13 | Documentar tokens em `docs/design-tokens.md` | doc | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T14 | Revisar contraste (WCAG AA) em light/dark | qa | 🔴 Alta | 20min | ⚪ Pendente | Michel |
+| T01 | Criar `tokens.css` com paleta cores (light/dark) | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T02 | Definir escala tipográfica (clamp fluido) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T03 | Definir sistema spacing (base 4px) + container | dev | 🟡 Média | 20min | ⚪ Pendente | Elias |
+| T04 | Definir border radius, transitions, z-index | dev | 🟢 Baixa | 15min | ⚪ Pendente | Elias |
+| T05 | Criar `reset.css` (modern-normalize based) | dev | 🟡 Média | 15min | ⚪ Pendente | Elias |
+| T06 | Criar `utilities.css` (sr-only, container, etc.) | dev | 🟢 Baixa | 15min | ⚪ Pendente | Elias |
+| T07 | Criar `globals.css` + importar no `app/layout.tsx` | dev | 🔴 Alta | 10min | ⚪ Pendente | Elias |
+| T08 | Configurar `next/font` Inter (variável, self-hosted) | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T09 | Implementar tipografia fluida `clamp()` nos tokens | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T10 | Implementar dark mode nativo (`prefers-color-scheme`) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T11 | Criar ThemeProvider (Context) + hook `useTheme` | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T12 | Criar página `/design-tokens` (dev only) para visualização | dev | 🟢 Baixa | 45min | ⚪ Pendente | Elias |
+| T13 | Documentar tokens em `docs/design-tokens.md` | doc | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T14 | Revisar contraste (WCAG AA) em light/dark | qa | 🔴 Alta | 20min | ⚪ Pendente | Elias |
 
 ---
 

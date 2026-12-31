@@ -6,10 +6,10 @@ type: projeto
 tags: [portfolio, nextjs, typescript, css-modules, vercel]
 status: ativo
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 objetivo: "Portfólio pessoal minimalista com sistema de design próprio, mobile-first, deploy na Vercel"
 sucesso: "Site no ar com Hero, Sobre, Projetos, Contato; design tokens funcionando; código versionado e documentado"
-stakeholders: ["Michel Fiquene"]
+stakeholders: ["Elias Carlos"]
 area_responsavel: pessoal
 data_inicio: 2026-12-30
 data_fim_prevista: 2027-02-28
@@ -59,9 +59,9 @@ Criar um portfólio pessoal profissional, performático e de fácil manutenção
 
 | Papel | Nome | Responsabilidade |
 |-------|------|------------------|
-| Sponsor | Michel Fiquene | Decisão final, priorização, conteúdo |
-| Lead | Michel Fiquene | Arquitetura, desenvolvimento, deploy |
-| Design | Michel Fiquene | Tokens, componentes, estilo visual |
+| Sponsor | Elias Carlos | Decisão final, priorização, conteúdo |
+| Lead | Elias Carlos | Arquitetura, desenvolvimento, deploy |
+| Design | Elias Carlos | Tokens, componentes, estilo visual |
 
 ---
 

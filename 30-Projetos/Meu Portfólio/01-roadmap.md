@@ -6,7 +6,7 @@ type: plano
 tags: [projeto, roadmap, portfolio]
 status: ativo
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 projeto: Meu Portfólio
 ---
 

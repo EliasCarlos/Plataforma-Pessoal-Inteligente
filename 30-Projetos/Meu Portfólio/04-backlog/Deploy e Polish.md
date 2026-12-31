@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, deploy, vercel, seo, performance]
 status: planejado
 created: 20261230-2359
-updated: 20261230-2359
+updated: 20261231-0007
 projeto: "Meu Portfólio"
 epico: "Deploy & Polish"
 prioridade: alta
@@ -29,7 +29,7 @@ Deploy em produção na Vercel com domínio próprio, SEO completo, performance 
 ### Incluído
 
 - [ ] **Vercel**: projeto conectado ao GitHub, preview deployments, production deploy
-- [ ] **Domínio**: domínio próprio configurado (ex: `michelfiquene.dev`), DNS, SSL automático
+- [ ] **Domínio**: domínio próprio configurado (ex: `eliascarlos.dev`), DNS, SSL automático
 - [ ] **SEO completo**: sitemap.xml, robots.txt, meta tags por página, OG images dinâmicas, JSON-LD
 - [ ] **Performance**: `next/image` otimizado, fonts self-hosted, code splitting, ISR para projetos
 - [ ] **Analytics**: Plausible/Umami (privacy-first, sem cookies, LGPD compliant)
@@ -51,26 +51,26 @@ Deploy em produção na Vercel com domínio próprio, SEO completo, performance 
 
 | ID | Task | Tipo | Prioridade | Estimativa | Status | Responsável |
 |----|------|------|------------|------------|--------|-------------|
-| T01 | Criar projeto Vercel + conectar repo GitHub | infra | 🔴 Alta | 10min | ⚪ Pendente | Michel |
-| T02 | Configurar variáveis de ambiente na Vercel (se houver) | infra | 🟡 Média | 10min | ⚪ Pendente | Michel |
-| T03 | Deploy preview funcionando em PRs | infra | 🔴 Alta | 5min | ⚪ Pendente | Michel |
-| T04 | Deploy production + domínio próprio + SSL | infra | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T05 | `sitemap.ts` dinâmico (todas rotas + projetos MDX) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T06 | `robots.txt` via metadata API | dev | 🟡 Média | 10min | ⚪ Pendente | Michel |
-| T07 | OG images dinâmicas (`app/opengraph-image.tsx`) | dev | 🟡 Média | 45min | ⚪ Pendente | Michel |
-| T08 | JSON-LD: Person (home), WebSite (todas), Project (projetos) | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T09 | Otimização imagens: `next/image` + blur placeholders + AVIF/WebP | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T10 | Fontes: `next/font` Inter self-hosted + preload + `font-display: swap` | dev | 🔴 Alta | 20min | ⚪ Pendente | Michel |
-| T11 | Code splitting: dynamic imports para componentes pesados | dev | 🟡 Média | 30min | ⚪ Pendente | Michel |
-| T12 | ISR para projetos (`revalidate: 3600` ou `on-demand`) | dev | 🟢 Baixa | 30min | ⚪ Pendente | Michel |
-| T13 | Integrar Plausible/Umami (script async, sem cookies) | dev | 🟡 Média | 20min | ⚪ Pendente | Michel |
-| T14 | GitHub Action: Lighthouse CI em PRs (threshold ≥ 90) | dev | 🔴 Alta | 45min | ⚪ Pendente | Michel |
-| T15 | GitHub Action: typecheck + lint + build em PRs | dev | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T16 | Substituir mocks: bio real, foto real, skills reais, projetos reais | doc | 🔴 Alta | contínuo | ⚪ Pendente | Michel |
-| T17 | Auditoria final: Lighthouse ≥ 90 (Perf, A11y, SEO, BP) | qa | 🔴 Alta | 30min | ⚪ Pendente | Michel |
-| T18 | Teste cross-browser: Chrome, Firefox, Safari (mobile + desktop) | qa | 🟡 Média | 45min | ⚪ Pendente | Michel |
-| T19 | Documentar processo de deploy + rollback no `README.md` | doc | 🟢 Baixa | 20min | ⚪ Pendente | Michel |
-| T20 | (Opcional) PWA: manifest + service worker + instalável | dev | 🟢 Baixa | 60min | ⚪ Pendente | Michel |
+| T01 | Criar projeto Vercel + conectar repo GitHub | infra | 🔴 Alta | 10min | ⚪ Pendente | Elias |
+| T02 | Configurar variáveis de ambiente na Vercel (se houver) | infra | 🟡 Média | 10min | ⚪ Pendente | Elias |
+| T03 | Deploy preview funcionando em PRs | infra | 🔴 Alta | 5min | ⚪ Pendente | Elias |
+| T04 | Deploy production + domínio próprio + SSL | infra | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T05 | `sitemap.ts` dinâmico (todas rotas + projetos MDX) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T06 | `robots.txt` via metadata API | dev | 🟡 Média | 10min | ⚪ Pendente | Elias |
+| T07 | OG images dinâmicas (`app/opengraph-image.tsx`) | dev | 🟡 Média | 45min | ⚪ Pendente | Elias |
+| T08 | JSON-LD: Person (home), WebSite (todas), Project (projetos) | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T09 | Otimização imagens: `next/image` + blur placeholders + AVIF/WebP | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T10 | Fontes: `next/font` Inter self-hosted + preload + `font-display: swap` | dev | 🔴 Alta | 20min | ⚪ Pendente | Elias |
+| T11 | Code splitting: dynamic imports para componentes pesados | dev | 🟡 Média | 30min | ⚪ Pendente | Elias |
+| T12 | ISR para projetos (`revalidate: 3600` ou `on-demand`) | dev | 🟢 Baixa | 30min | ⚪ Pendente | Elias |
+| T13 | Integrar Plausible/Umami (script async, sem cookies) | dev | 🟡 Média | 20min | ⚪ Pendente | Elias |
+| T14 | GitHub Action: Lighthouse CI em PRs (threshold ≥ 90) | dev | 🔴 Alta | 45min | ⚪ Pendente | Elias |
+| T15 | GitHub Action: typecheck + lint + build em PRs | dev | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T16 | Substituir mocks: bio real, foto real, skills reais, projetos reais | doc | 🔴 Alta | contínuo | ⚪ Pendente | Elias |
+| T17 | Auditoria final: Lighthouse ≥ 90 (Perf, A11y, SEO, BP) | qa | 🔴 Alta | 30min | ⚪ Pendente | Elias |
+| T18 | Teste cross-browser: Chrome, Firefox, Safari (mobile + desktop) | qa | 🟡 Média | 45min | ⚪ Pendente | Elias |
+| T19 | Documentar processo de deploy + rollback no `README.md` | doc | 🟢 Baixa | 20min | ⚪ Pendente | Elias |
+| T20 | (Opcional) PWA: manifest + service worker + instalável | dev | 🟢 Baixa | 60min | ⚪ Pendente | Elias |
 
 ---
 
@@ -109,7 +109,7 @@ Deploy em produção na Vercel com domínio próprio, SEO completo, performance 
 
 ## 📝 Notas & Decisões
 
-- **Domínio**: sugerido `michelfiquene.dev` ou `michelfiquene.tech` (`.dev` requer HTTPS)
+- **Domínio**: sugerido `eliascarlos.dev` ou `eliascarlos.tech` (`.dev` requer HTTPS)
 - **DNS**: Vercel nameservers ou A/CNAME records
 - **OG Images**: `app/opengraph-image.tsx` gera SVG dinâmico com título da página
 - **ISR**: `export const revalidate = 3600` em `app/projetos/[slug]/page.tsx` (futuro)
