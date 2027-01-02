@@ -6,7 +6,7 @@ type: backlog
 tags: [projeto, backlog, design-system, tokens, css]
 status: concluido
 created: 20261230-2359
-updated: 20261231-0135
+updated: 20270102-1242
 projeto: "Meu Portfólio"
 epico: "Design System"
 prioridade: alta
@@ -60,7 +60,7 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 | T08 | Configurar `next/font` Inter (variável, self-hosted) | dev | 🔴 Alta | 20min | ✅ Concluída | Elias |
 | T09 | Implementar tipografia fluida `clamp()` nos tokens | dev | 🔴 Alta | 30min | ✅ Concluída | Elias |
 | T10 | Implementar dark mode nativo (`prefers-color-scheme`) | dev | 🔴 Alta | 30min | ✅ Concluída | Elias |
-| T11 | Criar ThemeProvider (Context) + hook `useTheme` | dev | 🟡 Média | 30min | 🟡 Preparado (inline) | Elias |
+| T11 | Criar ThemeProvider (Context) + hook `useTheme` | dev | 🟡 Média | 30min | ✅ Concluída (inline) | Elias |
 | T12 | Criar página `/design-tokens` (dev only) | dev | 🟢 Baixa | 45min | ⚪ Pendente | Elias |
 | T13 | Documentar tokens em `docs/design-tokens.md` | doc | 🟡 Média | 30min | ⚪ Pendente | Elias |
 | T14 | Revisar contraste (WCAG AA) em light/dark | qa | 🔴 Alta | 20min | ⚪ Pendente | Elias |
@@ -72,7 +72,7 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 1. [x] `tokens.css` contém: cores (light/dark), tipografia, spacing, radius, transitions, z-index
 2. [x] Fonte Inter carrega via `next/font` (self-hosted, preload, variável)
 3. [x] Tipografia usa `clamp()` para escala fluida mobile→desktop
-4. [x] Spacing system base 4px (`--space-1` a `--space-20`)
+4. [x] Spacing system base 4px (`--space-1` a `--space-32`)
 5. [x] Container max-width `72rem` + padding responsivo
 6. [x] Dark mode funciona via `prefers-color-scheme` (sem JS)
 7. [x] ThemeProvider preparado (Context + hook) para toggle futuro
@@ -114,7 +114,7 @@ Implementar o sistema de design próprio baseado em CSS Custom Properties (token
 
 - **Total tasks:** 14
 - **Concluídas:** 11
-- **Em andamento:** 1 (T11 - ThemeProvider preparado)
+- **Em andamento:** 0
 - **Bloqueadas:** 0
 - **% Concluído:** 79%
 

@@ -6,7 +6,7 @@ type: plano
 tags: [projeto, roadmap, portfolio]
 status: ativo
 created: 20261230-2359
-updated: 20261231-0135
+updated: 20270102-1242
 projeto: Meu Portfólio
 ---
 
@@ -23,6 +23,7 @@ projeto: Meu Portfólio
 | Setup | Kickoff | Charter + ADR 001 + Repo GitHub | 2026-12-30 | ✅ | — |
 | Setup | Ambiente | Next.js 15 + TS + ESLint + Prettier + Husky | 2026-12-31 | ✅ | Kickoff |
 | Setup | Estrutura | Pastas src/, content/, public/, tokens/ | 2026-12-31 | ✅ | Ambiente |
+| Setup | Tooling | ESLint Airbnb + Prettier + Husky + README | 2027-01-02 | ✅ | Estrutura |
 | Design System | Tokens | tokens.css + theme provider + dark mode | 2026-12-31 | ✅ | Estrutura |
 | Design System | Tipografia | Inter font + clamp() fluido + escala | 2026-12-31 | ✅ | Tokens |
 | Design System | Espaçamento | Sistema 4px + container + utilities | 2026-12-31 | ✅ | Tipografia |
@@ -49,8 +50,10 @@ projeto: Meu Portfólio
 - [x] ADR 001: Stack e Arquitetura
 - [x] Repo GitHub criado + clone local (`eliascarlos/meu-portfolio`)
 - [x] Next.js 15 + TS strict + ESLint (create-next-app)
+- [x] ESLint Airbnb + Prettier + Husky + lint-staged
 - [x] Estrutura de pastas: `src/{app,components,content,styles,utils,types}`, `public/`
 - [x] `.gitignore` completo
+- [x] `README.md` completo
 - [x] Primeiro commit + push (projeto completo)
 
 ### Fase 2 — Design System ✅

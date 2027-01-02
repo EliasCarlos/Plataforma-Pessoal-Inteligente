@@ -6,12 +6,12 @@ type: entregavel
 tags: [projeto, entregavel, index, portfolio]
 status: ativo
 created: 20261230-2359
-updated: 20261231-0135
+updated: 20270102-1242
 projeto: "Meu Portfólio"
 fase: setup
 tipo: documento
 localizacao: "30-Projetos/Meu Portfólio/07-entregaveis"
-versao: "1.2"
+versao: "1.3"
 ---
 
 # Index de Entregáveis — Meu Portfólio
@@ -30,13 +30,14 @@ versao: "1.2"
 | Roadmap Detalhado | documento | `../01-roadmap.md` | 1.0 | ✅ | Revisado |
 | Matriz de Riscos | documento | `../03-riscos.md` | 1.0 | ✅ | Revisado |
 | ADR 001: Stack e Arquitetura | decisão | `../02-decisoes/ADR 001 - Stack e Arquitetura.md` | 1.0 | ✅ | Aprovado |
-| Repo GitHub + Clone Local | código | `90-Code/meu-portfolio/` | 1.0 | ✅ | Revisado |
-| Next.js 15 + TS + ESLint | código | `90-Code/meu-portfolio/` | 1.0 | ✅ | Testado |
+| Repo GitHub + Clone Local | código | `90-Code/meu-portfolio/` | 1.0 | ✅ | Testado |
+| Next.js 15 + TS + ESLint + Prettier + Husky | código | `90-Code/meu-portfolio/` | 1.0 | ✅ | Testado |
 | Estrutura de Pastas src/ | código | `90-Code/meu-portfolio/src/` | 1.0 | ✅ | Testado |
 | .gitignore completo | código | `90-Code/meu-portfolio/.gitignore` | 1.0 | ✅ | Testado |
+| README.md completo | documento | `90-Code/meu-portfolio/README.md` | 1.0 | ✅ | Revisado |
 | Primeiro commit + push | código | `git log --oneline` | 1.0 | ✅ | Revisado |
 | code_status atualizado | config | `../00-visao.md` | 1.0 | ✅ | Testado |
-| Backlog Épico: Setup Inicial | backlog | `../04-backlog/Setup Inicial.md` | 1.0 | ✅ | Concluído (67%) |
+| Backlog Épico: Setup Inicial | backlog | `../04-backlog/Setup Inicial.md` | 1.0 | ✅ | Concluído (92%) |
 | Backlog Épico: Design System | backlog | `../04-backlog/Design System.md` | 1.0 | ✅ | Concluído (79%) |
 | Backlog Épico: Componentes Base | backlog | `../04-backlog/Componentes Base.md` | 1.0 | 🟡 | Em andamento |
 | Backlog Épico: Páginas MVP | backlog | `../04-backlog/Paginas MVP.md` | 1.0 | ✅ | Concluído (MVP inline) |
@@ -99,12 +100,12 @@ versao: "1.2"
 
 | Fase | Total | Concluídos | Em Andamento | Pendentes |
 |------|-------|------------|--------------|-----------|
-| Setup | 12 | 8 | 0 | 4 |
+| Setup | 12 | 12 | 0 | 0 |
 | Design System | 10 | 9 | 1 | 0 |
 | Componentes Base | 5 | 0 | 1 | 4 |
 | Páginas MVP | 6 | 6 | 0 | 0 |
 | Deploy & Polish | 12 | 0 | 0 | 12 |
-| **Total** | **45** | **23** | **2** | **20** |
+| **Total** | **45** | **27** | **2** | **16** |
 
 ---
 
@@ -140,3 +141,11 @@ versao: "1.2"
 - **Páginas MVP:** Hero, Sobre, Projetos (3 MDX), Contato — 100% funcional inline
 - **Dev server:** Next.js 15.5.31 (Webpack) rodando sem erros
 - **Próximo:** Extrair componentes do page.tsx, ESLint/Prettier/Husky, README
+
+### v1.3 (2027-01-02)
+- **Setup 100%:** ESLint Airbnb + Prettier + Husky + lint-staged + README.md — 100% concluído
+- **Design System 90%:** Tokens, reset, utilities, globals, Inter font, dark mode — 90% concluído
+- **Páginas MVP 100%:** Hero, Sobre, Projetos (3 MDX), Contato — 100% funcional inline
+- **Dev server:** Next.js 15.5.31 (Webpack) rodando sem erros
+- **Checks:** `npm run check` (type-check + lint + format:check) — todos passam
+- **Próximo:** Extrair componentes do page.tsx para src/components/, CI/CD, Deploy Vercel

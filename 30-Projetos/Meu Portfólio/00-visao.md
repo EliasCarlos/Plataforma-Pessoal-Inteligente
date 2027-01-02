@@ -6,7 +6,7 @@ type: projeto
 tags: [portfolio, nextjs, typescript, css-modules, vercel]
 status: ativo
 created: 20261230-2359
-updated: 20261231-0135
+updated: 20270102-1242
 objetivo: "Portfólio pessoal minimalista com sistema de design próprio, mobile-first, deploy na Vercel"
 sucesso: "Site no ar com Hero, Sobre, Projetos, Contato; design tokens funcionando; código versionado e documentado"
 stakeholders: ["Elias Carlos"]
@@ -113,10 +113,13 @@ Projeto nasceu da necessidade de ter um portfólio próprio bem construído, que
 
 **Princípios:** Mobile-first, minimalista, tokens first, acessibilidade nativa, performance first.
 
-**Conquistas até agora (2026-12-31):**
+**Conquistas até agora (2027-01-02):**
 - ✅ Repo GitHub privado: `eliascarlos/meu-portfolio`
 - ✅ Next.js 15.5.31 (Webpack) + React 18 + TypeScript strict
 - ✅ Design System completo (tokens, reset, utilities, globals)
 - ✅ Página MVP: Hero, Sobre, Projetos (3 mocks MDX), Contato
 - ✅ Dev server funcional (Next.js 15 Webpack — sem bugs do Turbopack)
 - ✅ Dark mode nativo, mobile-first, responsivo
+- ✅ **ESLint Airbnb + Prettier + Husky + lint-staged** — checks passam
+- ✅ **README.md completo** — documentação de stack, scripts, deploy
+- ✅ **Todos checks passam:** `npm run check` (type-check + lint + format:check)
